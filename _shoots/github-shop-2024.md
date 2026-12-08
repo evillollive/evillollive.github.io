@@ -3,7 +3,7 @@ title: "GitHub Shop Spring Collection"
 client: "GitHub"
 year: 2024
 role: "Creative Director"
-cover: "08930"
+cover: "00030"
 order: 3
 description: "Lifestyle shoot for the GitHub Shop's spring collection: pickleball, bike rides, campfires and roller skating, all outdoors."
 photos:
