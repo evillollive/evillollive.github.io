@@ -10,6 +10,7 @@ permalink: /social/
     {% for st in site.data.copy.social_stats %}<p class="stat"><span class="stat-num">{{ st.number }}</span> <span class="stat-label">{{ st.label }}</span></p>{% endfor %}
   </div>
   <p class="stats-note">{{ site.data.copy.social_stats_note }}</p>
+  {% if site.data.copy.social_paid_note %}<p class="stats-note stats-paid">{{ site.data.copy.social_paid_note }}</p>{% endif %}
 </section>
 <section class="wrap social-list">
   <ul class="social-grid">
