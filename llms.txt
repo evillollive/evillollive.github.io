@@ -16,7 +16,8 @@ permalink: /llms.txt
 ## Main pages
 
 - [Home]({{ site.url }}/): {{ site.data.copy.home_headline }} {{ site.data.copy.home_sub }}
-- [Work]({{ site.url }}/work/): All {{ site.films | size }} films, grouped by {% for t in site.data.tabs %}{% unless t.name == "Featured" or t.name == "All" %}{{ t.name }}{% unless forloop.rindex0 == 1 %}, {% endunless %}{% endunless %}{% endfor %}.
+- [Films]({{ site.url }}/work/): All {{ site.films | size }} films, grouped by {% for t in site.data.tabs %}{% unless t.name == "Featured" or t.name == "All" %}{{ t.name }}{% unless forloop.rindex0 == 1 %}, {% endunless %}{% endunless %}{% endfor %}.
+- [Photos]({{ site.url }}/photos/): Photo shoots Alex creative directed: {% assign sh = site.shoots | sort: "order" %}{% for s in sh %}{{ s.title }} ({{ s.client }}, {{ s.year }}){% unless forloop.last %}, {% endunless %}{% endfor %}.
 - [Services]({{ site.url }}/services/): {{ site.data.services.statement }} {{ site.data.services.intro }}
 - [About]({{ site.url }}/about/): Bio, honors, credits and memberships.
 - [Reach out]({{ site.url }}/contact/): Project brief form and email.
