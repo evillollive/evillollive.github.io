@@ -11,7 +11,7 @@ permalink: /social/
   {% if site.data.social.size > 0 %}
   <ul class="facts">
     {% for s in site.data.social %}
-    <li><a href="{{ s.url }}">{{ s.title }} <span aria-hidden="true">↗</span></a> <span>{{ s.client }}, {{ s.platform }}, {{ s.year }}</span></li>
+    <li><a href="{{ s.url }}">{{ s.title }} <span aria-hidden="true">↗</span></a> <span>{{ s.client }}, {{ s.platform }}{% if s.year %}, {{ s.year }}{% endif %}</span></li>
     {% endfor %}
   </ul>
   {% else %}

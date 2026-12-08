@@ -11,7 +11,7 @@ permalink: /writing/
   {% if site.data.writing.size > 0 %}
   <ul class="facts">
     {% for w in site.data.writing %}
-    <li><a href="{{ w.url }}">{{ w.title }} <span aria-hidden="true">↗</span></a> <span>{{ w.outlet }}, {{ w.role }}, {{ w.year }}</span></li>
+    <li><a href="{{ w.url }}">{{ w.title }} <span aria-hidden="true">↗</span></a> <span>{{ w.outlet }}, {{ w.role }}{% if w.year %}, {{ w.year }}{% endif %}</span></li>
     {% endfor %}
   </ul>
   {% else %}
