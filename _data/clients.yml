@@ -3,37 +3,37 @@
 # height is the display height in pixels, tuned by eye so the logos look about the same size.
 - name: GitHub
   file: github.svg
-  height: 30
+  height: 29
 - name: Microsoft
   file: microsoft.svg
-  height: 28
+  height: 27
 - name: Amazon
   file: amazon.svg
   height: 32
 - name: Intel
   file: intel.svg
-  height: 30
+  height: 33
 - name: Cisco
   file: cisco.svg
-  height: 40
+  height: 50
 - name: Acer
   file: acer.svg
-  height: 24
+  height: 26
 - name: Gates Foundation
   file: gates-foundation.svg
-  height: 38
+  height: 48
 - name: UNHCR, the UN Refugee Agency
   file: unhcr.svg
-  height: 44
+  height: 40
 - name: PATH
   file: path.svg
-  height: 34
+  height: 36
 - name: Gentiva
   file: gentiva.svg
-  height: 32
+  height: 36
 - name: Seattle Seahawks
   file: seahawks.svg
-  height: 30
+  height: 27
 - name: SEIU
   file: seiu.svg
-  height: 42
+  height: 52
