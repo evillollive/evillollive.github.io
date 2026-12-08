@@ -4,7 +4,7 @@ client: "Cisco"
 year: 2026
 role: "Creative Director"
 cover: "9880"
-order: 2
+order: 4
 description: "Editorial photo shoot inside Cisco Quantum Labs: the researchers, the chips, and the hardware behind quantum networking."
 photos:
   - file: "9880"

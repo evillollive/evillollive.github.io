@@ -4,7 +4,7 @@ client: "GitHub"
 year: 2023
 role: "Creative Director"
 cover: "01417"
-order: 3
+order: 1
 description: "Lifestyle shoot for the GitHub Shop's fall and holiday merch: real people, outdoors around Seattle, wearing the gear the way they actually would."
 photos:
   - file: "01417"
