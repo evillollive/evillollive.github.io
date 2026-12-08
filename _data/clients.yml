@@ -16,6 +16,9 @@
 - name: Cisco
   file: cisco.svg
   height: 40
+- name: Seattle Seahawks
+  file: seahawks.svg
+  height: 36
 - name: Gates Foundation
   file: gates-foundation.svg
   height: 38
@@ -25,6 +28,9 @@
 - name: PATH
   file: path.svg
   height: 34
+- name: SEIU
+  file: seiu.svg
+  height: 42
 - name: Gentiva
   file: gentiva.svg
   height: 32
