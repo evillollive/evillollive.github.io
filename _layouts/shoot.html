@@ -15,7 +15,7 @@ layout: default
 {% assign hero = page.photos | where: "file", page.cover | first %}
 <section class="wrap shoot-hero">
   <a class="shot" href="{{ dir }}/{{ hero.file }}.jpg" data-alt="{{ hero.alt | escape }}">
-    <img src="{{ dir }}/{{ hero.file }}.jpg" alt="{{ hero.alt | escape }}" width="2400" height="1600">
+    <img src="{{ dir }}/{{ hero.file }}.jpg" alt="{{ hero.alt | escape }}" width="2400" height="1600"{% if page.cover_position %} style="object-position:{{ page.cover_position }}"{% endif %}>
   </a>
 </section>
 
