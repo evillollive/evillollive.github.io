@@ -1,0 +1,6 @@
+{% assign h = include.h | default: 2 %}<a class="card shoot-card" href="{{ include.shoot.url }}">
+  <img src="/assets/img/photos/shoots/{{ include.shoot.slug }}/{{ include.shoot.cover }}-sm.jpg" alt="" loading="lazy" width="900" height="600">
+  <span class="tags">{{ include.shoot.client }} · {{ include.shoot.year }}</span>
+  <h{{ h }} class="ttl">{{ include.shoot.title }}</h{{ h }}>
+  <span class="meta">{{ include.shoot.role }} · {{ include.shoot.photos | size }} photos</span>
+</a>

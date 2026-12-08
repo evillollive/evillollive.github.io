@@ -28,6 +28,9 @@ collections:
   films:
     output: true
     permalink: /work/:name/
+  shoots:
+    output: true
+    permalink: /photos/:name/
 
 defaults:
   - scope:
@@ -41,6 +44,11 @@ defaults:
       layout: film
       seo:
         type: WebPage
+  - scope:
+      path: ""
+      type: shoots
+    values:
+      layout: shoot
 
 plugins:
   - jekyll-seo-tag

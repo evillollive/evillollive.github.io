@@ -1,0 +1,18 @@
+---
+layout: default
+title: Photos
+description: Photo shoots creative directed by Alex Perrault for brands including Intel and Cisco.
+permalink: /photos/
+---
+{% assign shoots = site.shoots | sort: "order" %}
+<section class="wrap page-head">
+  <h1 class="page-statement">Photo shoots I creative directed.</h1>
+</section>
+
+<section class="wrap work-grid">
+  <div class="grid">
+    {% for s in shoots %}{% include shoot-card.html shoot=s %}{% endfor %}
+  </div>
+</section>
+
+<p class="wrap ask">Need stills alongside your film? <a href="/contact/">Let’s talk.</a></p>

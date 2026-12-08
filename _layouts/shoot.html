@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% assign dir = "/assets/img/photos/shoots/" | append: page.slug %}
+<section class="wrap film-head">
+  <a class="tags" href="/photos/">Photos</a>
+  <h1 class="disp">{{ page.title }}</h1>
+  <p class="shoot-credits">
+    <span>{{ page.client }}</span>
+    <span>{{ page.year }}</span>
+    <span>{{ page.role }}: Alex Perrault</span>
+  </p>
+  {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+</section>
+
+{% assign hero = page.photos | where: "file", page.cover | first %}
+<section class="wrap shoot-hero">
+  <a class="shot" href="{{ dir }}/{{ hero.file }}.jpg" data-alt="{{ hero.alt | escape }}">
+    <img src="{{ dir }}/{{ hero.file }}.jpg" alt="{{ hero.alt | escape }}" width="2400" height="1600">
+  </a>
+</section>
+
+<section class="wrap shoot-gallery{% if page.gallery == 'grid' %} is-grid{% endif %}" aria-label="{{ page.title }} photos">
+  {% for p in page.photos %}{% if p.file == page.cover %}{% continue %}{% endif %}
+  <a class="shot" href="{{ dir }}/{{ p.file }}.jpg" data-alt="{{ p.alt | escape }}">
+    <img src="{{ dir }}/{{ p.file }}-sm.jpg" alt="{{ p.alt | escape }}" {% if p.tall %}width="600" height="900"{% else %}width="900" height="600"{% endif %}{% unless forloop.index <= 4 %} loading="lazy"{% endunless %}>
+  </a>
+  {% endfor %}
+</section>
+
+<p class="wrap ask"><a href="/photos/">← All photo shoots</a></p>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img alt="">
+  <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">‹</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next photo">›</button>
+</dialog>
