@@ -1,0 +1,13 @@
+<section class="wrap section interviews" aria-labelledby="interviews-h">
+  <div class="section-head">
+    <h2 id="interviews-h">Interview setups</h2>
+  </div>
+  <ul class="iv-grid">
+    {% for s in site.data.interviews %}
+    <li class="iv" tabindex="0">
+      <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="Interview setup: {{ s.shoot | escape }}, {{ s.location | escape }}" width="582" height="327" loading="lazy">
+      <span class="iv-cap"><strong>{{ s.shoot }}</strong>{{ s.location }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
