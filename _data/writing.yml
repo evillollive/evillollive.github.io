@@ -11,6 +11,26 @@
   role: Writer
   year: 2026
   url: https://blog.github.com/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/
+- title: Agrippa-d'Aubigné Terrace, Geneva
+  outlet: Atlas Obscura
+  role: Writer
+  url: https://www.atlasobscura.com/places/agrippa-daubigne-terrace
+- title: Grotte de Glace, Chamonix
+  outlet: Atlas Obscura
+  role: Writer
+  url: https://www.atlasobscura.com/places/mer-de-glace-ice-cave
+- title: Ima Market, Imphal
+  outlet: Atlas Obscura
+  role: Writer
+  url: https://www.atlasobscura.com/places/ima-mothers-market
+- title: World’s Only Art Nouveau McDonald’s, Subotica
+  outlet: Atlas Obscura
+  role: Writer
+  url: https://www.atlasobscura.com/places/world-s-only-art-nouveau-mcdonald-s
+- title: Makoko, Lagos
+  outlet: Atlas Obscura
+  role: Writer
+  url: https://www.atlasobscura.com/places/makoko-lagos-nigeria
 - title: "Hack the World: Why hackathons are still the best place to learn to build"
   outlet: GitHub Blog
   role: Contributor
@@ -56,23 +76,3 @@
   role: Contributor
   year: 2023
   url: https://blog.github.com/news-insights/company-news/github-celebrates-the-ingenuity-of-developers-with-disabilities-in-new-video-series/
-- title: Agrippa-d'Aubigné Terrace, Geneva
-  outlet: Atlas Obscura
-  role: Writer
-  url: https://www.atlasobscura.com/places/agrippa-daubigne-terrace
-- title: Grotte de Glace, Chamonix
-  outlet: Atlas Obscura
-  role: Writer
-  url: https://www.atlasobscura.com/places/mer-de-glace-ice-cave
-- title: Ima Market, Imphal
-  outlet: Atlas Obscura
-  role: Writer
-  url: https://www.atlasobscura.com/places/ima-mothers-market
-- title: World’s Only Art Nouveau McDonald’s, Subotica
-  outlet: Atlas Obscura
-  role: Writer
-  url: https://www.atlasobscura.com/places/world-s-only-art-nouveau-mcdonald-s
-- title: Makoko, Lagos
-  outlet: Atlas Obscura
-  role: Writer
-  url: https://www.atlasobscura.com/places/makoko-lagos-nigeria

@@ -58,6 +58,7 @@ plugins:
 
 markdown: kramdown
 exclude:
+  - tools
   - README.md
   - Gemfile
   - Gemfile.lock

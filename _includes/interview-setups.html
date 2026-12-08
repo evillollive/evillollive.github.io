@@ -1,13 +1,25 @@
 <section class="wrap section interviews" aria-labelledby="interviews-h">
-  <div class="section-head">
+  <div class="section-head iv-head">
     <h2 id="interviews-h">Everyone’s best side</h2>
+    <button type="button" class="iv-toggle" aria-controls="iv-stage">See them on a map</button>
   </div>
-  <ul class="iv-grid">
-    {% for s in site.data.interviews %}
-    <li class="iv" tabindex="0">
-      <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="Interview setup{% if s.location != "" %} in {{ s.location | escape }}{% endif %}" width="582" height="327" loading="lazy">
-      {% if s.location != "" %}<span class="iv-cap">{{ s.location }}</span>{% endif %}
-    </li>
-    {% endfor %}
-  </ul>
+  <p class="iv-filter" hidden><span></span> <button type="button" class="iv-clear">Show all</button></p>
+  <div class="iv-stage" id="iv-stage">
+    <ul class="iv-grid">
+      {% for s in site.data.interviews %}
+      <li class="iv" tabindex="0" data-file="{{ s.file }}" role="button" aria-label="Interview setup{% if s.location != "" %} in {{ s.location | escape }}{% endif %}. Show on the map">
+        <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="" width="582" height="327" loading="lazy">
+        {% if s.location != "" %}<span class="iv-cap">{{ s.location }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    <div class="iv-map" hidden>
+      <img src="/assets/img/world-map.svg" alt="" width="1000" height="470">
+      {% for p in site.data.interview_spots %}
+      <button type="button" class="iv-dot" style="left:{{ p.x }}%;top:{{ p.y }}%;--n:{{ p.count }}" data-files="{{ p.files | join: ' ' }}" data-label="{{ p.label | escape }}" aria-label="{{ p.label | escape }}: {{ p.count }} interview{% if p.count > 1 %}s{% endif %}. Show the photos">
+        <span class="iv-tip" aria-hidden="true">{{ p.label }}</span>
+      </button>
+      {% endfor %}
+    </div>
+  </div>
 </section>

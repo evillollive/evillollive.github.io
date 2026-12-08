@@ -1,0 +1,356 @@
+[
+ {
+  "x": 13.05,
+  "y": 30.72,
+  "count": 4,
+  "label": "San Francisco, CA (4)",
+  "files": [
+   "03",
+   "10",
+   "45",
+   "26"
+  ]
+ },
+ {
+  "x": 19.79,
+  "y": 36.65,
+  "count": 1,
+  "label": "Houston, TX",
+  "files": [
+   "01"
+  ]
+ },
+ {
+  "x": 85.82,
+  "y": 32.26,
+  "count": 1,
+  "label": "Tokyo, Japan",
+  "files": [
+   "75"
+  ]
+ },
+ {
+  "x": 79.87,
+  "y": 42.08,
+  "count": 2,
+  "label": "Hong Kong, China (2)",
+  "files": [
+   "51",
+   "50"
+  ]
+ },
+ {
+  "x": 14.98,
+  "y": 25.94,
+  "count": 3,
+  "label": "Seattle, WA (3)",
+  "files": [
+   "55",
+   "60",
+   "24"
+  ]
+ },
+ {
+  "x": 23.72,
+  "y": 39.55,
+  "count": 1,
+  "label": "Miami, FL",
+  "files": [
+   "53"
+  ]
+ },
+ {
+  "x": 90.62,
+  "y": 78.57,
+  "count": 1,
+  "label": "Brisbane, QLD",
+  "files": [
+   "64"
+  ]
+ },
+ {
+  "x": 24.95,
+  "y": 28.65,
+  "count": 1,
+  "label": "Pittsburgh, PA",
+  "files": [
+   "92"
+  ]
+ },
+ {
+  "x": 52.62,
+  "y": 22.8,
+  "count": 1,
+  "label": "Košice, Slovakia",
+  "files": [
+   "06"
+  ]
+ },
+ {
+  "x": 46.39,
+  "y": 17.05,
+  "count": 1,
+  "label": "Dundee, Scotland",
+  "files": [
+   "80"
+  ]
+ },
+ {
+  "x": 23.17,
+  "y": 33.67,
+  "count": 2,
+  "label": "Atlanta, GA (2)",
+  "files": [
+   "46",
+   "44"
+  ]
+ },
+ {
+  "x": 25.89,
+  "y": 29.86,
+  "count": 1,
+  "label": "Baltimore, MD",
+  "files": [
+   "08"
+  ]
+ },
+ {
+  "x": 48.62,
+  "y": 24.58,
+  "count": 1,
+  "label": "ATLAS Experiment, CERN, Switzerland",
+  "files": [
+   "33"
+  ]
+ },
+ {
+  "x": 47.7,
+  "y": 53.66,
+  "count": 1,
+  "label": "Lagos, Nigeria",
+  "files": [
+   "83"
+  ]
+ },
+ {
+  "x": 46.66,
+  "y": 19.32,
+  "count": 1,
+  "label": "Sheffield, UK",
+  "files": [
+   "69"
+  ]
+ },
+ {
+  "x": 47.19,
+  "y": 21.37,
+  "count": 3,
+  "label": "London, UK (3)",
+  "files": [
+   "15",
+   "68",
+   "12"
+  ]
+ },
+ {
+  "x": 28.58,
+  "y": 25.61,
+  "count": 1,
+  "label": "Bangor, ME",
+  "files": [
+   "07"
+  ]
+ },
+ {
+  "x": 89.29,
+  "y": 83.28,
+  "count": 1,
+  "label": "Sydney, NSW",
+  "files": [
+   "73"
+  ]
+ },
+ {
+  "x": 13.93,
+  "y": 25.15,
+  "count": 1,
+  "label": "Portland, OR",
+  "files": [
+   "87"
+  ]
+ },
+ {
+  "x": 14.95,
+  "y": 20.95,
+  "count": 1,
+  "label": "Vancouver, BC",
+  "files": [
+   "18"
+  ]
+ },
+ {
+  "x": 13.09,
+  "y": 33.1,
+  "count": 2,
+  "label": "Thousand Oaks, CA (2)",
+  "files": [
+   "21",
+   "04"
+  ]
+ },
+ {
+  "x": 19.58,
+  "y": 34.33,
+  "count": 1,
+  "label": "Dallas, TX",
+  "files": [
+   "05"
+  ]
+ },
+ {
+  "x": 15.84,
+  "y": 24.01,
+  "count": 1,
+  "label": "Redmond, WA",
+  "files": [
+   "57"
+  ]
+ },
+ {
+  "x": 44.58,
+  "y": 35.23,
+  "count": 1,
+  "label": "Marrakesh, Morocco",
+  "files": [
+   "16"
+  ]
+ },
+ {
+  "x": 21.4,
+  "y": 34.74,
+  "count": 3,
+  "label": "Jackson, MS (3)",
+  "files": [
+   "25",
+   "02",
+   "22"
+  ]
+ },
+ {
+  "x": 15.36,
+  "y": 33.89,
+  "count": 1,
+  "label": "Phoenix, AZ",
+  "files": [
+   "84"
+  ]
+ },
+ {
+  "x": 27.81,
+  "y": 27.62,
+  "count": 1,
+  "label": "Boston, MA",
+  "files": [
+   "101"
+  ]
+ },
+ {
+  "x": 13.84,
+  "y": 22.3,
+  "count": 1,
+  "label": "Kent, WA",
+  "files": [
+   "23"
+  ]
+ },
+ {
+  "x": 57.05,
+  "y": 55.71,
+  "count": 1,
+  "label": "Kakuma, Kenya",
+  "files": [
+   "58"
+  ]
+ },
+ {
+  "x": 23.64,
+  "y": 36.19,
+  "count": 1,
+  "label": "Jacksonville, FL",
+  "files": [
+   "39"
+  ]
+ },
+ {
+  "x": 14.16,
+  "y": 33.72,
+  "count": 1,
+  "label": "Los Angeles, CA",
+  "files": [
+   "20"
+  ]
+ },
+ {
+  "x": 49.9,
+  "y": 23.05,
+  "count": 1,
+  "label": "Augsburg, Germany",
+  "files": [
+   "89"
+  ]
+ },
+ {
+  "x": 26.78,
+  "y": 28.48,
+  "count": 1,
+  "label": "New York City, NY",
+  "files": [
+   "31"
+  ]
+ },
+ {
+  "x": 18.69,
+  "y": 36.88,
+  "count": 1,
+  "label": "San Antonio, TX",
+  "files": [
+   "17"
+  ]
+ },
+ {
+  "x": 25.6,
+  "y": 26.44,
+  "count": 1,
+  "label": "Toronto, ON",
+  "files": [
+   "102"
+  ]
+ },
+ {
+  "x": 27.28,
+  "y": 25.55,
+  "count": 1,
+  "label": "Burlington, VT",
+  "files": [
+   "94"
+  ]
+ },
+ {
+  "x": 14.75,
+  "y": 23.61,
+  "count": 1,
+  "label": "Bellevue, WA",
+  "files": [
+   "13"
+  ]
+ },
+ {
+  "x": 48.36,
+  "y": 20.22,
+  "count": 1,
+  "label": "Amsterdam, Netherlands",
+  "files": [
+   "70"
+  ]
+ }
+]
