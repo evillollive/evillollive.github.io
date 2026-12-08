@@ -1,7 +1,7 @@
 ---
 title: "How Marks & Spencer uses GitHub"
 client: "GitHub"
-youtube: "-ex1sSm3kdc"
+youtube: "y8QtW6Qd1J8"
 tags: ["Tech", "Case studies"]
 label: "Tech · Case study"
 role: "Director, Producer, Writer"
