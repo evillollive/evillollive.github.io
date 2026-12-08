@@ -6,12 +6,24 @@
   views: 1.7M
   url: https://www.youtube.com/shorts/Busz5mhYa_s
   thumb: Busz5mhYa_s.jpg
+- title: The best new GitHub swag?
+  client: GitHub
+  platform: Instagram
+  views: 1M
+  url: https://www.instagram.com/github/reel/C7Ed0xDsYC7/
+  thumb: C7Ed0xDsYC7.jpg
 - title: "Linus Torvalds: Known more for Git than Linux?"
   client: GitHub
   platform: YouTube Shorts
   views: 1.4M
   url: https://www.youtube.com/shorts/0wLidyXzFk8
   thumb: 0wLidyXzFk8.jpg
+- title: At CERN, finding the universe's smallest particles
+  client: GitHub
+  platform: Instagram
+  views: 97K
+  url: https://www.instagram.com/github/reel/DZ3eFqwDiPv/
+  thumb: DZ3eFqwDiPv.jpg
 - title: The phone call no developer wants to get
   client: GitHub
   platform: YouTube Shorts
@@ -24,15 +36,3 @@
   views: 35K
   url: https://www.youtube.com/shorts/P_gizaPKgPY
   thumb: P_gizaPKgPY.jpg
-- title: How OpenClaw tracks issues without user telemetry
-  client: GitHub
-  platform: YouTube Shorts
-  views: 17K
-  url: https://www.youtube.com/shorts/rDILFdyGVNU
-  thumb: rDILFdyGVNU.jpg
-- title: The surprising origin of Python's name
-  client: GitHub
-  platform: YouTube Shorts
-  views: 15K
-  url: https://www.youtube.com/shorts/FW7tsn75zh4
-  thumb: FW7tsn75zh4.jpg
