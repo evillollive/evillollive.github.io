@@ -15,24 +15,24 @@ photos:
   - file: "0071"
     tall: true
     alt: "A researcher in a lab coat holding a wafer in its case"
-  - file: "0302"
-    alt: "Three Cisco Quantum Labs researchers standing in front of lab racks"
+  - file: "9999"
+    alt: "Three Cisco Quantum Labs leaders in the lab, the center one holding a wafer"
   - file: "0213"
     tall: true
     alt: "A researcher adjusting an optical bench while holding a laptop"
   - file: "0332"
     tall: true
     alt: "Glowing yellow and green optical fiber on a lab table"
-  - file: "0420"
-    alt: "Fiber cables plugged into a Cisco switch"
   - file: "0472"
     tall: true
     alt: "Fiber alignment stages on an optical table, coiled yellow fiber around them"
   - file: "0552"
     tall: true
     alt: "A cryostat in a rack wrapped in coaxial and fiber cables"
-  - file: "0576"
-    alt: "Magenta Qunnect quantum networking units in a rack, powered by Cisco"
+  - file: "9771"
+    alt: "A quantum photonic chip on a white surface lit with blue"
+  - file: "9867"
+    alt: "A gloved hand holding up a silicon wafer to the light"
   - file: "9816"
     alt: "A row of gold-patterned quantum chips on a blue tray"
   - file: "9828"
