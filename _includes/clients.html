@@ -1,6 +1,18 @@
 <section class="wrap clients-section" aria-labelledby="clients-h">
   <h2 id="clients-h">{{ site.data.copy.logos_heading }}</h2>
-  <ul class="clients">
-    {% for c in site.data.clients %}<li><img class="clogo" src="/assets/img/logos/{{ c.file }}" alt="{{ c.name }}" style="--h: {{ c.height }}px"></li>{% endfor %}
+  <ul class="clients" data-show="12">
+    {% for c in site.data.clients %}<li{% if c.pin %} data-pin{% endif %}><img class="clogo" src="/assets/img/logos/{{ c.file }}" alt="{{ c.name }}" style="--h: {{ c.height }}px"></li>{% endfor %}
   </ul>
+  <script>
+  // Show every pinned logo plus a random pick of the rest, mixed together. Runs before the row is drawn.
+  (function (ul) {
+    var all = Array.prototype.slice.call(ul.children), n = +ul.getAttribute('data-show');
+    function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    var pins = all.filter(function (li) { return li.hasAttribute('data-pin'); });
+    var rest = shuffle(all.filter(function (li) { return !li.hasAttribute('data-pin'); }));
+    var show = shuffle(pins.concat(rest.slice(0, Math.max(0, n - pins.length))));
+    all.forEach(function (li) { ul.removeChild(li); });
+    show.forEach(function (li) { ul.appendChild(li); });
+  })(document.currentScript.previousElementSibling);
+  </script>
 </section>

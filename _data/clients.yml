@@ -1,13 +1,17 @@
-# Logos in the "Selected clients" row (Home and About).
+# Logos in the "Worked with" rows (Home and About). Twelve show at a time:
+# every logo marked pin: true, then the rest picked at random on each page load.
 # To add a client: put its logo file in /assets/img/logos/ and add a line here.
 # height is the display height in pixels, tuned by eye so the logos look about the same size.
 - name: GitHub
+  pin: true
   file: github.svg
   height: 29
 - name: Microsoft
+  pin: true
   file: microsoft.svg
   height: 27
 - name: Amazon
+  pin: true
   file: amazon.svg
   height: 32
 - name: Intel
@@ -37,3 +41,29 @@
 - name: SEIU
   file: seiu.svg
   height: 52
+- name: Netflix
+  file: netflix.svg
+  height: 32
+  pin: true
+- name: National Geographic
+  file: natgeo.svg
+  height: 34
+  pin: true
+- name: History
+  file: history.svg
+  height: 46
+- name: A&E
+  file: ae.svg
+  height: 30
+- name: PBS
+  file: pbs.svg
+  height: 32
+- name: TLC
+  file: tlc.svg
+  height: 30
+- name: Food Network
+  file: food.svg
+  height: 44
+- name: Travel Channel
+  file: travel.svg
+  height: 40
