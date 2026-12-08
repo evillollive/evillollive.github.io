@@ -1,5 +1,5 @@
 # Writing tab. One entry per piece, newest first.
-# role: Writer, or Creative director for pieces someone else wrote.
+# role: Writer when my name is on it, Contributor when it is not.
 # Example:
 # - title: Title of the piece
 #   outlet: Atlas Obscura
@@ -11,6 +11,51 @@
   role: Writer
   year: 2026
   url: https://blog.github.com/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/
+- title: "Hack the World: Why hackathons are still the best place to learn to build"
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2026
+  url: https://blog.github.com/developer-skills/career-growth/hack-the-world-why-hackathons-are-still-the-best-place-to-learn-to-build/
+- title: OpenClaw went viral. Meet the maintainers building and securing it.
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2026
+  url: https://blog.github.com/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/
+- title: How ASOS ships faster for 17M customers with GitHub Copilot
+  outlet: GitHub customer story
+  role: Contributor
+  year: 2026
+  url: https://github.com/customer-stories/asos
+- title: "7 learnings from Anders Hejlsberg: The architect behind C# and TypeScript"
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2026
+  url: https://blog.github.com/developer-skills/programming-languages-and-frameworks/7-learnings-from-anders-hejlsberg-the-architect-behind-c-and-typescript/
+- title: "Why developers still flock to Python: Guido van Rossum on readability, AI, and the future of programming"
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2025
+  url: https://blog.github.com/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
+- title: "Octoverse: A new developer joins GitHub every second as AI leads TypeScript to #1"
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2025
+  url: https://blog.github.com/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/
+- title: Cathay embraces AI-powered development to deliver securely at scale
+  outlet: GitHub customer story
+  role: Contributor
+  year: 2025
+  url: https://github.com/customer-stories/cathay
+- title: TELUS streamlined productivity by replacing their DevOps tools with GitHub
+  outlet: GitHub customer story
+  role: Contributor
+  year: 2023
+  url: https://github.com/customer-stories/telus
+- title: GitHub celebrates the ingenuity of developers with disabilities in new video series
+  outlet: GitHub Blog
+  role: Contributor
+  year: 2023
+  url: https://blog.github.com/news-insights/company-news/github-celebrates-the-ingenuity-of-developers-with-disabilities-in-new-video-series/
 - title: Agrippa-d'Aubigné Terrace, Geneva
   outlet: Atlas Obscura
   role: Writer

@@ -243,3 +243,4 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 /* Writing and Social lists */
 .writing-list{padding-top:48px}
 .empty-note{color:var(--muted)}
+@media (max-width:640px){.writing-list .facts li>span{flex-basis:100%}}
