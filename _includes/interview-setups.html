@@ -5,8 +5,8 @@
   <ul class="iv-grid">
     {% for s in site.data.interviews %}
     <li class="iv" tabindex="0">
-      <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="Interview setup: {{ s.shoot | escape }}, {{ s.location | escape }}" width="582" height="327" loading="lazy">
-      <span class="iv-cap"><strong>{{ s.shoot }}</strong>{{ s.location }}</span>
+      <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="Interview setup{% if s.location != "" %} in {{ s.location | escape }}{% endif %}" width="582" height="327" loading="lazy">
+      {% if s.location != "" %}<span class="iv-cap">{{ s.location }}</span>{% endif %}
     </li>
     {% endfor %}
   </ul>
