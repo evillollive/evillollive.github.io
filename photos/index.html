@@ -5,11 +5,9 @@ description: Photo shoots creative directed by Alex Perrault for brands includin
 permalink: /photos/
 ---
 {% assign shoots = site.shoots | sort: "order" %}
-<section class="wrap page-head">
-  <h1 class="page-statement">Photo shoots I creative directed.</h1>
-</section>
+<h1 class="sr-only">Photos</h1>
 
-<section class="wrap work-grid">
+<section class="wrap work-grid photos-grid">
   <div class="grid">
     {% for s in shoots %}{% include shoot-card.html shoot=s %}{% endfor %}
   </div>
