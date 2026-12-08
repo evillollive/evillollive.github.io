@@ -54,3 +54,31 @@ if (form) {
     window.location.href = href;
   });
 }
+
+// Photo viewer: opens a gallery photo full screen. Without JavaScript the link opens the photo.
+(function () {
+  var box = document.querySelector('.lightbox');
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  if (!box || !shots.length || typeof box.showModal !== 'function') return;
+  var img = box.querySelector('img');
+  var i = 0, opener = null;
+  function show(n) {
+    i = (n + shots.length) % shots.length;
+    img.src = shots[i].getAttribute('href');
+    img.alt = shots[i].getAttribute('data-alt') || '';
+  }
+  shots.forEach(function (a, n) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); opener = a; show(n); box.showModal();
+    });
+  });
+  box.querySelector('.lb-prev').addEventListener('click', function () { show(i - 1); });
+  box.querySelector('.lb-next').addEventListener('click', function () { show(i + 1); });
+  box.querySelector('.lb-close').addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  box.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+  box.addEventListener('close', function () { img.removeAttribute('src'); if (opener) opener.focus(); });
+})();
