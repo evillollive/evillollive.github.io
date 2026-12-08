@@ -14,7 +14,12 @@ about_paragraphs:
 about_closing: Have a project in mind? Tell me about it.
 
 social_statement: Short films and cuts made for social feeds.
-social_stat: More than 5 million views across 69 Shorts for GitHub.
+social_stats:
+  - number: 16M+
+    label: views
+  - number: 600K+
+    label: likes, comments, shares and saves
+social_stats_note: Short videos for GitHub, 2024 to now
 writing_statement: Articles, blog posts and other writing.
 
 contact_intro: Tell me a little about the project. A rough outline is enough to start.
