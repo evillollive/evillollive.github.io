@@ -267,3 +267,16 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 @media (prefers-reduced-motion:reduce){.iv-stage.is-wiping .iv{transition-delay:0s}}
 .iv-grid[hidden],.iv-map[hidden],.iv-filter[hidden]{display:none}
 @media (max-width:640px){.iv-dot{width:8px;height:8px;border-width:1.5px}.iv-tip{font-size:12px;max-width:200px}}
+
+/* Social tab */
+.social-stat{margin:0;font-size:19px;color:var(--accent);font-weight:600}
+.social-list{padding-top:48px}
+.social-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 16px}
+.social-card a{display:flex;flex-direction:column;gap:12px;color:var(--text);text-decoration:none}
+.social-card img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;transition:opacity .2s}
+.social-card a:hover img{opacity:.85}
+.social-card a:hover .social-title{color:var(--accent)}
+.social-title{font-size:15px;line-height:1.4;font-weight:600}
+.social-meta{display:block;margin-top:4px;color:var(--muted);font-size:13px}
+@media (max-width:1000px){.social-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

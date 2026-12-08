@@ -1,8 +1,38 @@
-# Social tab. One entry per piece.
-# Example:
-# - title: Name of the piece
-#   client: GitHub
-#   platform: Instagram
-#   year: 2025
-#   url: https://...
-[]
+# Social tab. One entry per piece, in the order shown.
+# thumb is a 540x960 image in assets/img/social/. views is the rounded count shown on the card.
+- title: How this open source project broke Minecraft
+  client: GitHub
+  platform: YouTube Shorts
+  views: 1.7M
+  url: https://www.youtube.com/shorts/Busz5mhYa_s
+  thumb: Busz5mhYa_s.jpg
+- title: "Linus Torvalds: Known more for Git than Linux?"
+  client: GitHub
+  platform: YouTube Shorts
+  views: 1.4M
+  url: https://www.youtube.com/shorts/0wLidyXzFk8
+  thumb: 0wLidyXzFk8.jpg
+- title: The phone call no developer wants to get
+  client: GitHub
+  platform: YouTube Shorts
+  views: 129K
+  url: https://www.youtube.com/shorts/dA4zwkXCU6Y
+  thumb: dA4zwkXCU6Y.jpg
+- title: Anders Hejlsberg on the worst programming language for AI
+  client: GitHub
+  platform: YouTube Shorts
+  views: 35K
+  url: https://www.youtube.com/shorts/P_gizaPKgPY
+  thumb: P_gizaPKgPY.jpg
+- title: How OpenClaw tracks issues without user telemetry
+  client: GitHub
+  platform: YouTube Shorts
+  views: 17K
+  url: https://www.youtube.com/shorts/rDILFdyGVNU
+  thumb: rDILFdyGVNU.jpg
+- title: Turning the GitHub Universe badge into a retro gaming console
+  client: GitHub
+  platform: YouTube Shorts
+  views: 8.8K
+  url: https://www.youtube.com/shorts/x9fk4qzhA9Q
+  thumb: x9fk4qzhA9Q.jpg
