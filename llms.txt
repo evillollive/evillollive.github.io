@@ -24,7 +24,7 @@ permalink: /llms.txt
 - [Services]({{ site.url }}/services/): {{ site.data.services.statement }} {{ site.data.services.intro }}
 - [About]({{ site.url }}/about/): Bio, honors, credits and memberships.
 - [Reach out]({{ site.url }}/contact/): Project brief form and email.
-- [Bonus]({{ site.url }}/bonus/): Free, open source production tools Alex built, plus side projects.
+- [Extras]({{ site.url }}/extras/): Interview setups from Alex's shoots, plus the free tools and apps he builds.
 
 ## Services
 

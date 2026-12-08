@@ -1,27 +1,16 @@
 ---
-layout: default
-title: Bonus
-description: Bonus material from Alex Perrault, including free, open source production tools and a couple of side projects.
+layout: null
 permalink: /bonus/
+sitemap: false
 ---
-<section class="wrap page-head">
-  <h1 class="page-statement">Free, open source tools I built for my own productions, plus a couple of side projects.</h1>
-</section>
-
-{% for g in site.data.tools %}
-<section class="wrap section tools-group">
-  <h2>{{ g.group }}</h2>
-  <div class="tool-grid">
-    {% for t in g.items %}
-    <article class="tool">
-      <h3>{{ t.name }}</h3>
-      <p>{{ t.line }}</p>
-      <div class="tool-links">
-        {% if t.try %}<a class="cta small" href="{{ t.try }}">Try it</a>{% endif %}
-        <a class="ghost small" href="{{ t.source }}">Source on GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-</section>
-{% endfor %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to Extras</title>
+<link rel="canonical" href="https://evilolive.com/extras/">
+<meta http-equiv="refresh" content="0; url=/extras/">
+<meta name="robots" content="noindex">
+</head>
+<body><p>This page moved to <a href="/extras/">Extras</a>.</p></body>
+</html>

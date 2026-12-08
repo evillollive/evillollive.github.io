@@ -1,0 +1,29 @@
+---
+layout: default
+title: Extras
+description: Extras from Alex Perrault, including interview setups from his shoots and the free tools and apps he builds.
+permalink: /extras/
+---
+<section class="wrap page-head">
+  <h1 class="page-statement">Interview setups from around the world, plus tools and apps I’ve been building.</h1>
+</section>
+
+{% include interview-setups.html %}
+
+{% for g in site.data.tools %}
+<section class="wrap section tools-group">
+  <h2>{{ g.group }}</h2>
+  <div class="tool-grid">
+    {% for t in g.items %}
+    <article class="tool">
+      <h3>{{ t.name }}</h3>
+      <p>{{ t.line }}</p>
+      <div class="tool-links">
+        {% if t.try %}<a class="cta small" href="{{ t.try }}">{{ t.try_label | default: "Visit site" }}</a>{% endif %}
+        {% if t.source %}<a class="ghost small" href="{{ t.source }}">{{ t.source_label | default: "Source on GitHub" }} <span aria-hidden="true">↗</span></a>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
