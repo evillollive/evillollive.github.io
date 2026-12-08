@@ -20,7 +20,7 @@
   <nav class="nav" aria-label="Main">
     <a href="/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
     <a href="/work/"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>Films</a>
-    <a href="/social/"{% if page.url == '/social/' %} aria-current="page"{% endif %}>Social</a>
+    {% if site.data.social.size > 0 %}<a href="/social/"{% if page.url == '/social/' %} aria-current="page"{% endif %}>Social</a>{% endif %}
     <a href="/writing/"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
     <a href="/photos/"{% if page.url contains '/photos/' %} aria-current="page"{% endif %}>Photos</a>
     <a href="/services/"{% if page.url == '/services/' %} aria-current="page"{% endif %}>Services</a>
