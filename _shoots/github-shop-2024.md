@@ -35,9 +35,6 @@ photos:
     alt: "A woman in a blue Octocat tee smiling in a forest"
   - file: "09290"
     alt: "Two hikers in GitHub gear walking between huge mossy trees"
-  - file: "08888"
-    tall: true
-    alt: "A cyclist with a GitHub backpack riding away down a leafy path"
   - file: "09618"
     tall: true
     alt: "A man in a gray GitHub tee laughing while typing at a desk by a window"
