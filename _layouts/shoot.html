@@ -13,8 +13,15 @@ layout: default
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 </section>
 
-<section class="wrap shoot-gallery" aria-label="{{ page.title }} photos">
-  {% for p in page.photos %}
+{% assign hero = page.photos | where: "file", page.cover | first %}
+<section class="wrap shoot-hero">
+  <a class="shot" href="{{ dir }}/{{ hero.file }}.jpg" data-alt="{{ hero.alt | escape }}">
+    <img src="{{ dir }}/{{ hero.file }}.jpg" alt="{{ hero.alt | escape }}" width="2400" height="1600">
+  </a>
+</section>
+
+<section class="wrap shoot-gallery{% if page.gallery == 'grid' %} is-grid{% endif %}" aria-label="{{ page.title }} photos">
+  {% for p in page.photos %}{% if p.file == page.cover %}{% continue %}{% endif %}
   <a class="shot" href="{{ dir }}/{{ p.file }}.jpg" data-alt="{{ p.alt | escape }}">
     <img src="{{ dir }}/{{ p.file }}-sm.jpg" alt="{{ p.alt | escape }}" {% if p.tall %}width="600" height="900"{% else %}width="900" height="600"{% endif %}{% unless forloop.index <= 4 %} loading="lazy"{% endunless %}>
   </a>
