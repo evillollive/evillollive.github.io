@@ -1,5 +1,5 @@
 ---
-title: "GitHub Shop, Fall 2023"
+title: "GitHub Shop Fall Collection"
 client: "GitHub"
 year: 2023
 role: "Creative Director"

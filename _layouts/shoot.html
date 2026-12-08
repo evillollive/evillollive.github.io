@@ -10,7 +10,6 @@ layout: default
     <span>{{ page.year }}</span>
     <span>{{ page.role }}: Alex Perrault</span>
   </p>
-  {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 </section>
 
 {% assign hero = page.photos | where: "file", page.cover | first %}
