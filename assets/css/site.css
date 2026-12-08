@@ -234,3 +234,12 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .iv:focus-visible{box-shadow:0 0 0 2px var(--accent)}
 @media (max-width:900px){.iv-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.iv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.iv-cap{font-size:11px;padding:20px 8px 6px}}
+
+/* About links and closing line */
+.about-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:8px}
+.about-links a{font-weight:600}
+.about-ask{margin-top:24px;color:var(--soft)}
+
+/* Writing and Social lists */
+.writing-list{padding-top:48px}
+.empty-note{color:var(--muted)}

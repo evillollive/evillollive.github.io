@@ -1,0 +1,8 @@
+# Social tab. One entry per piece.
+# Example:
+# - title: Name of the piece
+#   client: GitHub
+#   platform: Instagram
+#   year: 2025
+#   url: https://...
+[]

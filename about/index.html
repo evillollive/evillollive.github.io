@@ -10,6 +10,12 @@ permalink: /about/
   <div class="about-text">
     <h1 class="about-open">{{ copy.about_opening }}</h1>
     {% for p in copy.about_paragraphs %}<p>{{ p }}</p>{% endfor %}
+    <p class="about-links">
+      {% if site.links.instagram != "" %}<a href="{{ site.links.instagram }}">Instagram <span aria-hidden="true">↗</span></a>{% endif %}
+      <a href="{{ site.links.imdb }}">IMDb <span aria-hidden="true">↗</span></a>
+      <a href="{{ site.links.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
+    </p>
+    <p class="about-ask">{{ copy.about_closing }}</p>
     <p><a class="cta" href="/contact/">Reach out</a></p>
   </div>
 </section>

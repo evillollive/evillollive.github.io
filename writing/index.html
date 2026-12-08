@@ -1,0 +1,20 @@
+---
+layout: default
+title: Writing
+description: Writing by Alex Perrault, including Atlas Obscura entries and GitHub Blog posts.
+permalink: /writing/
+---
+<section class="wrap page-head">
+  <h1 class="page-statement">{{ site.data.copy.writing_statement }}</h1>
+</section>
+<section class="wrap writing-list">
+  {% if site.data.writing.size > 0 %}
+  <ul class="facts">
+    {% for w in site.data.writing %}
+    <li><a href="{{ w.url }}">{{ w.title }} <span aria-hidden="true">↗</span></a> <span>{{ w.outlet }}, {{ w.role }}, {{ w.year }}</span></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-note">DRAFT: pieces go here once the links are in.</p>
+  {% endif %}
+</section>

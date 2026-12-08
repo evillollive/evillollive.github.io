@@ -1,0 +1,9 @@
+# Writing tab. One entry per piece, newest first.
+# role: Writer, or Creative director for pieces someone else wrote.
+# Example:
+# - title: Title of the piece
+#   outlet: Atlas Obscura
+#   role: Writer
+#   year: 2024
+#   url: https://...
+[]
