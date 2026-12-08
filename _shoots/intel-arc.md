@@ -2,8 +2,7 @@
 title: "Intel Arc"
 client: "Intel"
 year: 2024
-role: "Creative director"
-photographer: "Catchy"
+role: "Creative Director"
 cover: "1753"
 order: 1
 description: "Lifestyle photo shoot for Intel Arc graphics: gamers, creators, and PC builders at home and in an esports arena."

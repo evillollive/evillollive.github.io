@@ -2,8 +2,7 @@
 title: "Cisco Quantum Labs"
 client: "Cisco"
 year: 2026
-role: "Creative director"
-photographer: ""
+role: "Creative Director"
 cover: "9880"
 order: 2
 description: "Editorial photo shoot inside Cisco Quantum Labs: the researchers, the chips, and the hardware behind quantum networking."
