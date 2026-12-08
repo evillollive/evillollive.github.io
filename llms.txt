@@ -12,6 +12,7 @@ permalink: /llms.txt
 - To start a project: {{ site.url }}/contact/
 - LinkedIn: {{ site.links.linkedin }}
 - IMDb: {{ site.links.imdb }}
+- Instagram: {{ site.links.instagram }}
 
 ## Main pages
 
