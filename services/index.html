@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Services
-description: Alex Perrault produces, directs, writes and edits doc style films for brands, and can run every stage of a production, from creative briefs and casting to color, music, captions, audio description and translated versions.
+description: Seattle video production by Alex Perrault and evilolive. Documentary-style films for tech, healthcare and nonprofit brands, from creative brief and crew to edit, captions and delivery, in Seattle, Los Angeles, New York, London and on location anywhere.
 permalink: /services/
 ---
 {% assign s = site.data.services %}
@@ -24,6 +24,16 @@ permalink: /services/
   {% endfor %}
 </section>
 
+<section class="wrap svc-faq" aria-label="Questions">
+  <div class="svc">
+    <div class="svc-head"><h2>Questions</h2></div>
+    <div class="svc-body faq-list">
+      {% for f in site.data.faq %}<details class="faq"><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="wrap closing">
   <h2 class="disp">{{ site.data.copy.closing_line }}</h2>
   <div class="closing-actions">
@@ -36,12 +46,13 @@ permalink: /services/
 {
   "@context": "https://schema.org",
   "@type": "Service",
+  "@id": "{{ site.url }}/services/#service",
   "name": "Documentary-style film production for brands",
   "serviceType": "Video production",
   "description": {{ page.description | jsonify }},
   "url": {{ page.url | absolute_url | jsonify }},
-  "provider": { "@id": "{{ site.url }}/#alex" },
-  "areaServed": [{% for c in site.data.profile.works_in %}{ "@type": "City", "name": {{ c | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "provider": { "@id": "{{ site.url }}/#evilolive" },
+  "areaServed": [{% for c in site.data.profile.works_in %}{ "@type": "City", "name": {{ c | jsonify }} }, {% endfor %}"Worldwide"],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Services by production stage",
@@ -49,5 +60,15 @@ permalink: /services/
       { "@type": "OfferCatalog", "name": {{ st.name | jsonify }}, "itemListElement": [{% for i in st.items %}{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": {{ i | jsonify }} } }{% unless forloop.last %}, {% endunless %}{% endfor %}] }{% unless forloop.last %},{% endunless %}{% endfor %}
     ]
   }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in site.data.faq %}
+    { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
 }
 </script>

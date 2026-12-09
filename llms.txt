@@ -49,3 +49,9 @@ permalink: /llms.txt
 
 {% for g in site.data.tools %}{% for t in g.items %}- [{{ t.name }}]({{ t.try | default: t.source }}): {{ t.line }}
 {% endfor %}{% endfor %}
+
+## Questions
+
+{% for f in site.data.faq %}- {{ f.q }}
+  {{ f.a }}
+{% endfor %}

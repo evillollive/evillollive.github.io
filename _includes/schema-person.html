@@ -14,7 +14,27 @@
   "knowsAbout": {{ pr.specialties | jsonify }},
   "award": {{ pr.awards | jsonify }},
   "memberOf": [{% for m in pr.memberships %}{ "@type": "Organization", "name": {{ m.name | jsonify }}{% if m.note %}, "description": {{ m.note | jsonify }}{% endif %} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "worksFor": { "@id": "{{ site.url }}/#evilolive" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Savannah College of Art and Design" },
   "sameAs": [{{ site.links.linkedin | jsonify }}, {{ site.links.imdb | jsonify }}, {{ site.links.github | jsonify }}]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "{{ site.url }}/#evilolive",
+  "name": "evilolive",
+  "legalName": "evilolive LLC",
+  "url": "{{ site.url }}/",
+  "email": "mailto:{{ site.email }}",
+  "image": "{{ site.url }}/assets/img/photos/portrait-cern.jpg",
+  "description": "Seattle video production company run by producer and director Alex Perrault, making documentary-style films for tech, healthcare and nonprofit brands.",
+  "founder": { "@id": "{{ site.url }}/#alex" },
+  "address": { "@type": "PostalAddress", "addressLocality": {{ pr.city | jsonify }}, "addressRegion": {{ pr.region | jsonify }}, "addressCountry": {{ pr.country | jsonify }} },
+  "areaServed": [{% for c in pr.works_in %}{ "@type": "City", "name": {{ c | jsonify }} }, {% endfor %}"Worldwide"],
+  "knowsAbout": {{ pr.specialties | jsonify }},
+  "makesOffer": [{ "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "{{ site.url }}/services/#service", "name": "Video production" } }],
+  "sameAs": [{{ site.links.linkedin | jsonify }}, {{ site.links.instagram | jsonify }}]
 }
 </script>
