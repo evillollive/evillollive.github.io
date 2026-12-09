@@ -274,7 +274,10 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .stat-num{font-family:var(--disp);font-size:clamp(44px,6vw,64px);line-height:1;font-weight:700;color:var(--accent)}
 .stat-label{color:var(--soft);font-size:16px;max-width:320px}
 .stats-note{margin:0;color:var(--muted);font-size:14px}
-.stats-paid{margin-top:-16px}
+.stat-groups{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px 80px;max-width:1100px}
+.stat-group{display:flex;flex-direction:column;gap:14px}
+@media (max-width:640px){.stat-groups{gap:64px}.stat-group .social-stats{flex-wrap:nowrap;gap:24px}.stat-group .stat{flex:1 1 0;min-width:0}.stat-group .stat-num{font-size:44px}.stat-group .stat-label{font-size:15px}}
+.stat-group-label{margin:0;padding-top:12px;border-top:1px solid var(--line2);color:var(--text);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .social-list{padding-top:48px}
 .social-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 16px}
 .social-card a{display:flex;flex-direction:column;gap:12px;color:var(--text);text-decoration:none}

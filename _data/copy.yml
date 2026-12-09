@@ -14,13 +14,18 @@ about_paragraphs:
 about_closing: Have a project in mind? Tell me about it.
 
 social_statement: Short films and cuts made for social feeds.
-social_stats:
-  - number: 17M+
-    label: views
-  - number: 650K+
-    label: likes, comments, shares and saves
-social_stats_note: Short videos for GitHub, 2024 to now
-social_paid_note: Plus 5M+ views from paid campaigns on Microsoft's YouTube channel
+social_stat_groups:
+  - label: Organic
+    stats:
+      - number: 17M+
+        label: views
+      - number: 650K+
+        label: likes, comments, shares and saves
+  - label: Paid
+    stats:
+      - number: 5M+
+        label: views
+social_stats_note: Short videos for GitHub, 2024 to now. Paid numbers are from Microsoft's YouTube campaigns.
 writing_statement: Articles, blog posts and other writing.
 
 contact_intro: Tell me a little about the project. A rough outline is enough to start.
