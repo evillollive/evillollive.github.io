@@ -1,18 +1,37 @@
 ---
 layout: default
 title: Social
-description: Social-first films and cuts by Alex Perrault, with more than 23 million organic views and 750,000 likes, comments, shares and saves on short videos for GitHub and Microsoft since 2023.
+description: Short videos by Alex Perrault for GitHub and Microsoft's social channels since 2023, with more than 30 million views and 750,000 likes, comments, shares and saves.
 permalink: /social/
 ---
 <section class="wrap page-head">
-  <h1 class="sr-only">Social</h1>
-  <div class="stat-groups">
-    {% for g in site.data.copy.social_stat_groups %}<div class="stat-group">
-      <div class="social-stats">{% for st in g.stats %}<p class="stat"><span class="stat-num">{{ st.number }}</span> <span class="stat-label">{{ st.label }}</span></p>{% endfor %}</div>
-      <p class="stat-group-label">{{ g.label }}</p>
+  <h1 class="page-statement">{{ site.data.copy.social_statement }}</h1>
+  <div class="top-stats">
+    {% for st in site.data.copy.social_top %}<div class="top-stat">
+      <p class="stat"><span class="stat-num">{{ st.number }}</span> <span class="stat-label">{{ st.label }}</span></p>
+      {% if st.note %}<p class="stats-note">{{ st.note }}</p>{% endif %}
     </div>{% endfor %}
   </div>
-  <p class="stats-note">{{ site.data.copy.social_stats_note }}</p>
+</section>
+<section class="wrap social-more">
+  <div class="growth">
+    <div class="growth-text">
+      <p class="stat"><span class="stat-num">{{ site.data.copy.social_growth.number }}</span> <span class="stat-label">{{ site.data.copy.social_growth.label }}</span></p>
+      <p class="stats-note" id="growth-t">{{ site.data.copy.social_growth.chart_title }}</p>
+    </div>
+    <figure class="growth-chart">
+      <p class="stat-group-label">{{ site.data.copy.social_growth.chart_label }}</p>
+      {% include yt-growth.svg %}
+    </figure>
+  </div>
+  <div class="more-row">
+    <div class="social-stats">{% for st in site.data.copy.social_highlights %}<p class="stat"><span class="stat-num">{{ st.number }}</span> <span class="stat-label">{{ st.label }}</span></p>{% endfor %}</div>
+    <div class="platforms">
+      <p class="stat-group-label">{{ site.data.copy.social_platforms_title }}</p>
+      {% assign top = site.data.copy.social_platforms | map: "views" | sort | last %}
+      {% for pl in site.data.copy.social_platforms %}<div class="pbar"><span class="pbar-name">{{ pl.name }}</span><span class="pbar-bar"><span class="pbar-track"><span class="pbar-fill" style="width:{{ pl.views | times: 100 | divided_by: top }}%"></span></span><span class="pbar-num">{{ pl.views }}M</span></span></div>{% endfor %}
+    </div>
+  </div>
 </section>
 <section class="wrap social-list">
   <ul class="social-grid">

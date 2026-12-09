@@ -1,10 +1,10 @@
 # Social tab. One entry per piece, in the order shown.
 # thumb is a 540x960 image in assets/img/social/. views is the rounded count shown on the card.
-- title: How this open source project broke Minecraft
+- title: When your dad breaks Minecraft. And the internet.
   client: GitHub
-  platform: YouTube Shorts
-  views: 1.7M
-  url: https://www.youtube.com/shorts/Busz5mhYa_s
+  platform: Instagram
+  views: 3.2M
+  url: https://www.instagram.com/github/reel/DQL2aq3DO3C/
   thumb: Busz5mhYa_s.jpg
 - title: The best new GitHub swag?
   client: GitHub

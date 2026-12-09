@@ -13,21 +13,37 @@ about_paragraphs:
 
 about_closing: Have a project in mind? Tell me about it.
 
-social_statement: Short films and cuts made for social feeds.
-social_stat_groups:
-  - label: Organic
-    stats:
-      - number: 23M+
-        label: views
-      - number: 750K+
-        label: likes, comments, shares and saves
-  - label: Paid
-    stats:
-      - number: 7M+
-        label: additional views
-social_stats_note: Short videos for GitHub + Microsoft, 2023 to now. Paid numbers are from Microsoft's YouTube campaigns.
+social_statement: Short videos I've made for GitHub and Microsoft's social channels since 2023.
 writing_statement: Articles, blog posts and other writing.
 
 contact_intro: Tell me a little about the project. A rough outline is enough to start.
 
 closing_line: Have a story in mind?
+social_growth:
+  number: 2.4x
+  label: more views on GitHub's YouTube channel in 2025 than in 2024
+  chart_label: Monthly YouTube views
+  chart_title: GitHub's channel, 2024 to 2026 (3-month average)
+social_highlights:
+  - number: 3.2M
+    label: views on the Log4Shell reel, my most-watched post
+  - number: 1M
+    label: views on GitHub's first Instagram post to reach a million
+social_platforms_title: Views by platform
+social_platforms:
+  - name: Instagram
+    views: 7.4
+  - name: Microsoft
+    views: 5.7
+  - name: YouTube Shorts
+    views: 5.2
+  - name: TikTok
+    views: 3.0
+  - name: X
+    views: 2.1
+social_top:
+  - number: 30M+
+    label: views
+    note: 23M organic, 7M paid (Microsoft YouTube)
+  - number: 750K+
+    label: likes, comments, shares and saves
