@@ -24,7 +24,7 @@ social_stat_groups:
   - label: Paid
     stats:
       - number: 5M+
-        label: views
+        label: additional views
 social_stats_note: Short videos for GitHub, 2024 to now. Paid numbers are from Microsoft's YouTube campaigns.
 writing_statement: Articles, blog posts and other writing.
 
