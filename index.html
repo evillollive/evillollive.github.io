@@ -12,10 +12,10 @@ description: Alex Perrault is a producer, director and writer in Seattle who mak
 
 <section class="wrap hero-film">
   <a class="hero-link" href="{{ hero.url }}">
-    <img src="{{ hero.thumb }}" alt="" width="1280" height="720">
-    <span class="hero-caption">
+    <img src="{{ hero.hero_thumb | default: hero.thumb }}" alt="" width="1280" height="720">
+    <span class="hero-caption{% if hero.hero_play %} hero-bare{% endif %}"{% if hero.hero_play %} style="left:{{ hero.hero_play.x }};top:{{ hero.hero_play.y }}"{% endif %}>
       <span class="play-dot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
-      <span><span class="hero-kicker">Watch</span> <span class="hero-title">{{ hero.title }} · </span>{{ hero.runtime }}</span>
+      <span{% if hero.hero_play %} class="sr-only"{% endif %}><span class="hero-kicker">Watch</span> <span class="hero-title">{{ hero.title }} · </span>{{ hero.runtime }}{% if hero.shown_in %}<span class="hero-shown">Shown in {{ hero.shown_in }}</span>{% endif %}</span>
     </span>
   </a>
 </section>
@@ -29,7 +29,7 @@ description: Alex Perrault is a producer, director and writer in Seattle who mak
   </div>
   <div class="grid">
     {% assign featured = site.films | where_exp: "f", "f.featured" | sort: "featured" %}
-    {% for f in featured %}{% include film-card.html film=f %}{% endfor %}
+    {% for f in featured %}{% if f.url != hero.url %}{% include film-card.html film=f %}{% endif %}{% endfor %}
   </div>
 </section>
 

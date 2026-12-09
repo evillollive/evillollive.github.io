@@ -3,4 +3,5 @@
   <span class="tags">{{ include.film.label }}</span>
   <h{{ h }} class="ttl">{{ include.film.title }}</h{{ h }}>
   <span class="meta">{{ include.film.role }} · {{ include.film.runtime }}</span>
+  {% if include.film.shown_in %}<span class="shown">Shown in {{ include.film.shown_in }}</span>{% endif %}
 </a>

@@ -40,9 +40,12 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .hero{padding-top:64px;padding-bottom:40px;display:flex;flex-direction:column;gap:18px}
 .hero h1{font-size:clamp(30px,3.6vw,44px);line-height:1.15;letter-spacing:-.01em;max-width:900px}
 .hero-link{position:relative;display:block;border-radius:10px;overflow:hidden;color:var(--text);text-decoration:none}
-.hero-link img{width:100%;aspect-ratio:21/9;object-fit:cover;filter:brightness(.68);transition:filter .2s}
-.hero-link:hover img{filter:brightness(.8)}
+.hero-link img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:brightness(.85);transition:filter .2s}
+.hero-link:hover img{filter:brightness(.95)}
+.hero-caption.hero-bare{right:auto;bottom:auto;transform:translate(-50%,-50%)}
 .hero-caption{position:absolute;left:32px;right:32px;bottom:28px;display:flex;align-items:center;gap:16px;font-size:17px;font-weight:600;line-height:1.35}
+.hero-shown{display:block;margin-top:4px;font-size:14px;font-weight:500;color:var(--accent)}
+.card .shown{font-size:13px;color:var(--accent)}
 .hero-kicker{color:var(--accent);margin-right:6px}
 .play-dot{flex:none;width:64px;height:64px;border-radius:50%;background:var(--accent);color:var(--ground);display:flex;align-items:center;justify-content:center}
 .clients-section{padding-top:104px;display:flex;flex-direction:column;gap:32px}
@@ -167,6 +170,7 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
   .hero-link img{aspect-ratio:16/9}
   .hero-caption{left:16px;right:16px;bottom:16px;font-size:15px;gap:12px}
   .play-dot{width:52px;height:52px}
+  .hero-bare .play-dot{width:40px;height:40px}
   .section{padding-top:72px}
   .lede{font-size:18px}
   .hero-title{display:none}
