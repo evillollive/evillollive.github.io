@@ -4,6 +4,7 @@
   client: GitHub
   platform: Instagram
   views: 3.2M
+  note: "My most-watched post. On YouTube, it's GitHub's #1 Short ever for new subscribers."
   url: https://www.instagram.com/github/reel/DQL2aq3DO3C/
   thumb: Busz5mhYa_s.jpg
 - title: The best new GitHub swag?
@@ -17,22 +18,26 @@
   platform: YouTube Shorts
   views: 1.4M
   url: https://www.youtube.com/shorts/0wLidyXzFk8
+  note: GitHub's second most-watched Short ever.
   thumb: 0wLidyXzFk8.jpg
 - title: "Code is the language that we use to understand physics"
   client: GitHub
   platform: Instagram
   views: 242K
   url: https://www.instagram.com/github/reel/Da2--z-kW8i/
+  note: Filmed at CERN, where the web was born.
   thumb: Da2--z-kW8i.jpg
 - title: The surprising origin of Python's name
   client: GitHub
   platform: YouTube Shorts
-  views: 15K
+  views: 16K
   url: https://www.youtube.com/shorts/FW7tsn75zh4
+  note: Guido van Rossum, who created Python, on where the name came from.
   thumb: FW7tsn75zh4.jpg
 - title: Anders Hejlsberg on the worst programming language for AI
   client: GitHub
   platform: YouTube Shorts
   views: 35K
   url: https://www.youtube.com/shorts/P_gizaPKgPY
+  note: From my film with Anders Hejlsberg, who created C# and TypeScript.
   thumb: P_gizaPKgPY.jpg

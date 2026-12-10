@@ -1,0 +1,120 @@
+# Alex Perrault
+
+> Alex Perrault is a producer, director and writer based in Seattle. He makes doc style films for brands about people who love what they do, and specializes in getting real people to tell their best stories on camera. Most recently he was Senior Creative Producer at GitHub Films, working with the developers and maintainers behind open source software. Before that he led video at Designit, making films for Microsoft, Amazon, Acer and others. He started in broadcast and documentary and is a Daytime Emmy nominee. He is available to work as a local in Seattle, Los Angeles, New York and London.
+
+- Website: https://evilolive.com/
+- Email: alex@evilolive.com
+- Based in: Seattle, Washington, USA. Works as a local in Seattle, Los Angeles, New York, London.
+- To start a project: https://evilolive.com/contact/
+- LinkedIn: https://www.linkedin.com/in/alexperrault/
+- IMDb: https://www.imdb.com/name/nm1562423/
+- Instagram: https://www.instagram.com/alexperrault/
+
+## Main pages
+
+- [Home](https://evilolive.com/): I make films for brands about people who love what they do. I specialize in getting real people to tell their best stories on camera.
+- [Films](https://evilolive.com/work/): All 44 films, grouped by Tech, Healthcare, Case studies, Nonprofit, Portraits, Accessibility.
+- [Social](https://evilolive.com/social/): Short videos I've made for GitHub and Microsoft's social channels since 2023.
+- [Writing](https://evilolive.com/writing/): Articles, blog posts and other writing.
+- [Photos](https://evilolive.com/photos/): Photo shoots Alex creative directed: GitHub Shop Fall Collection (GitHub, 2023), Intel Arc (Intel, 2024), GitHub Shop Spring Collection (GitHub, 2024), Cisco Quantum Labs (Cisco, 2026).
+- [Services](https://evilolive.com/services/): I can take your film from idea to delivery. I’ll find the right people for every part of your project and manage them for you.
+- [About](https://evilolive.com/about/): Bio, honors, credits and memberships.
+- [Reach out](https://evilolive.com/contact/): Project brief form and email.
+- [Extras](https://evilolive.com/extras/): Interview setups from Alex's shoots, plus the free tools and apps he builds.
+
+## Services
+
+- Development: Creative briefs, Concepts and treatments, Scripts, Story research and pre-interviews, Storyboards
+- Pre-production: Budgets and schedules, Casting and talent scouting, Location scouting, Permits, Releases and approvals, Crew hiring, Travel and international shoots
+- Production: Directing, Interviewing, Camera and lighting, Sound, Drone, Multicam, Social-first capture on set
+- Post-production: Editing, Color correction, Sound editing and mix, Original music, Music licensing, Voiceover, Motion graphics
+- Delivery: Social and conference cutdowns, Captions, Audio description, Translated versions, Performance reporting
+
+## Background
+
+- Specialties: Documentary-style brand films; Customer stories and case study videos; Video portraits; Interviewing real people on camera; Films about technology and open source software; Healthcare films; Nonprofit and global health films; Accessible video, including captions and audio description
+- Past roles: Senior Creative Producer, GitHub Films; Group Creative Director, Video, Designit North America
+- Clients include: GitHub, Microsoft, Amazon, Intel, Cisco, Acer, Gates Foundation, UNHCR, the UN Refugee Agency, PATH, Gentiva, Seattle Seahawks, SEIU, Netflix, National Geographic, History, A&E, PBS, TLC, Food Network, Travel Channel
+- Broadcast and streaming credits: Netflix, Amazon Prime, PBS, Discovery, History, A&E, Travel Channel, Spike, Biography, NatGeo
+- Festival selections: Hot Docs, SXSW, Istanbul, Leeds Palestine, Roma CinemaDoc, Capital Filmmakers Madrid, Royal Film Commission Jordan, Sidewalk
+- Honor: Daytime Emmy nomination, Single Camera Editing (Sell This House)
+- Honor: Critics’ Choice Television Award winner, Best Reality Series (Hoarders)
+- Honor: A Life in Waves: SXSW Official Selection; Directors’ Choice Best Feature, Boston Underground
+- Honor: GLOW: Best Documentary at Gasparilla, Sidewalk (Audience Choice) and San Diego Comic-Con Independent
+- Honor: County Fair, Texas: Special Jury Award, Documentary Feature, Sidewalk
+- Member: Television Academy
+- Member: National Academy of Television Arts and Sciences (NATAS) (Emmy voting member)
+- Member: International Documentary Association
+- Member: Seattle Film Institute (Professional Advisory Committee)
+- Education: Savannah College of Art and Design (BFA Film, BFA Illustration)
+
+## Films
+
+- [Two decades of Git: A conversation with creator Linus Torvalds](https://evilolive.com/work/linus/): Twenty years after he wrote the first version of Git in 10 days, Linus Torvalds talks about how a tool for managing the Linux kernel became the foundation of modern software development. Client: GitHub. Alex's role: Director, Producer, Editor. Runtime: 41:49. Categories: Tech, Portraits.
+- [The Untold Story of Log4j and Log4Shell](https://evilolive.com/work/log4j/): In late 2021 the Log4Shell vulnerability hit nearly every company on the internet. Log4j maintainer Christian Grobmeier tells the inside story of the race to fix it. Client: GitHub. Alex's role: Director, Producer, Writer, Editor. Runtime: 33:43. Categories: Tech, Portraits.
+- [The history of C# and TypeScript with Anders Hejlsberg](https://evilolive.com/work/anders-hejlsberg/): Anders Hejlsberg created Turbo Pascal, Delphi, C#, and TypeScript. He talks about his 40-year career, the early days of open source at Microsoft, and why the TypeScript team ported its compiler to Go. Client: GitHub. Alex's role: Director, Producer, Writer, Editor. Runtime: 35:14. Categories: Tech, Portraits.
+- [What really happens at a 48-hour hackathon](https://evilolive.com/work/hackathon/): Participants and organizers at a 48-hour hackathon explain why an invention marathon is one of the best places to learn to build software. Client: GitHub. Alex's role: Co-Director, Co-Producer, Co-Writer. Runtime: 7:10. Categories: Tech.
+- [Anton’s journey: AI-powered coding for everyone](https://evilolive.com/work/anton/): Anton is a developer from Ukraine with cerebral palsy, which makes typing hard. AI coding tools let him write far less code by hand. Client: Microsoft. Alex's role: Director, Producer. Runtime: 1:41. Categories: Accessibility, Tech. Shown in: Satya Nadella’s Microsoft Ignite 2023 keynote. Audio-described version: https://www.youtube.com/watch?v=XAUvaRdCIa4
+- [Mercedes-Benz + HoloLens](https://evilolive.com/work/mercedes-hololens/): Microsoft customer case study: Mercedes-Benz uses HoloLens to help technicians solve complicated problems remotely. Directed, produced, written and edited by Alex Perrault. Client: Microsoft. Alex's role: Director, Producer, Writer, Editor. Runtime: 1:54. Categories: Tech, Case studies.
+- [We are Gentiva](https://evilolive.com/work/gentiva/): Anthem film for Gentiva. Co-directed and co-produced by Alex Perrault. Client: Gentiva. Alex's role: Co-Director, Co-Producer. Runtime: 2:15. Categories: Healthcare.
+- [GitHub powers open source healthcare solutions in India](https://evilolive.com/work/india-healthcare/): Doctors and engineers at Open Healthcare Network explain how CARE, their open source platform built on GitHub, is changing access to healthcare across India. Client: GitHub. Alex's role: Director, Producer, Co-Writer. Runtime: 4:35. Categories: Healthcare.
+- [How charity: water uses GitHub to bring clean water to millions](https://evilolive.com/work/charity-water/): charity: water runs its own engineering team. Its engineers explain how open source and GitHub Copilot keep its water projects transparent and free them to focus on real-world problems. Client: GitHub. Alex's role: Director, Producer. Runtime: 3:42. Categories: Nonprofit, Tech.
+- [Coding sustainability: The Ocean Cleanup’s mission to end plastic pollution](https://evilolive.com/work/ocean-cleanup/): The Ocean Cleanup combines naval architecture and data science to remove plastic from the Great Pacific Garbage Patch. A look at its cleanup systems and how it tests them. Client: GitHub. Alex's role: Director, Producer. Runtime: 9:37. Categories: Nonprofit, Tech.
+- [GitHub x One Acre Fund: How code is helping millions of farmers](https://evilolive.com/work/one-acre-fund/): One Acre Fund wants to help ten million farm families build a pathway out of poverty. Its developers explain how open source and GitHub Copilot help them build three times faster. Client: GitHub. Alex's role: Director, Producer. Runtime: 2:47. Categories: Nonprofit, Tech.
+- [OpenClaw Went Viral. Meet the Maintainers Building and Securing It.](https://evilolive.com/work/openclaw/): OpenClaw creator Peter Steinberger and key maintainers on building and securing the fastest growing project in GitHub history, from early WhatsApp hacks in Marrakesh to thousands of automated pull requests. Client: GitHub. Alex's role: Director, Producer, Writer, Editor. Runtime: 46:00. Categories: Tech.
+- [Can GitHub Copilot help teenagers build amazing apps in just 4 hours?](https://evilolive.com/work/teen-app-challenge/): Four teenagers get four hours and GitHub Copilot to build a complete app, with a ticket to GitHub Universe 2025 on the line. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 5:47. Categories: Nonprofit, Tech.
+- [Tony’s Chocolonely raises awareness of slave labor with Microsoft 365](https://evilolive.com/work/tonys-chocolonely/): Tony’s Chocolonely grew out of a journalist’s exposé of slave labor in the cocoa trade. As the Amsterdam company expanded, Microsoft 365 became how its team works with suppliers and West African partners. Client: Microsoft. Alex's role: Director, Producer. Runtime: 2:07. Categories: Tech, Case studies.
+- [VisualLive + NOX](https://evilolive.com/work/visuallive-nox/): Microsoft customer case study about VisualLive and NOX. Directed, produced, written and edited by Alex Perrault. Client: Microsoft. Alex's role: Director, Producer, Writer, Editor. Runtime: 2:18. Categories: Tech, Case studies.
+- [Presentation Studio](https://evilolive.com/work/presentation-studio/): Microsoft customer case study about Presentation Studio. Directed, produced and written by Alex Perrault. Client: Microsoft. Alex's role: Director, Producer, Writer. Runtime: 1:30. Categories: Tech, Case studies.
+- [How ASOS ships code faster with GitHub Copilot](https://evilolive.com/work/asos/): ASOS engineers on moving to GitHub and using GitHub Copilot and custom agents to cut routine work and ship features faster. Client: GitHub. Alex's role: Director, Producer. Runtime: 1:04. Categories: Tech, Case studies.
+- [How Marks & Spencer uses GitHub](https://evilolive.com/work/marks-and-spencer/): Marks & Spencer engineers on using GitHub's agentic tools to modernize how they work, as part of the M&S way of engineering. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 2:47. Categories: Tech, Case studies.
+- [How Cathay Pacific uses GitHub](https://evilolive.com/work/cathay-pacific/): Cathay Pacific engineers on using GitHub Copilot and GitHub Advanced Security to ship software faster and catch vulnerabilities earlier. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 2:18. Categories: Tech, Case studies.
+- [How open source and real-time data are used to fight wildfires](https://evilolive.com/work/wildfires/): The San Bernardino County Fire Protection District uses Esri’s mapping tools and open source code on GitHub to pull real-time data together, so firefighters can stay ahead of a blaze. Client: GitHub. Alex's role: Director, Producer, Co-Writer. Runtime: 2:49. Categories: Tech, Case studies.
+- [How GitHub Copilot optimizes Duolingo’s language teaching](https://evilolive.com/work/duolingo/): Duolingo’s engineers on how GitHub Copilot reduces friction for a team of 400+ and frees up time for new ideas. Client: GitHub. Alex's role: Producer. Runtime: 2:17. Categories: Tech, Case studies.
+- [Archer and Della: Creating a better way to connect](https://evilolive.com/work/archer-and-della/): Archer Calder built FreeSpeech so his non-speaking sister, Della, could communicate her own way. He made it open source so other non-speaking people can use it too. Client: Microsoft. Alex's role: Producer. Runtime: 3:09. Categories: Accessibility, Tech.
+- [Coding Accessibility: Becky](https://evilolive.com/work/becky/): The first film in GitHub’s Coding Accessibility series. Becky Tyler has quadriplegic cerebral palsy and uses her computer with her eyes. Wanting to play Minecraft led her into open source and a degree in applied computing. Client: GitHub. Alex's role: Producer. Runtime: 10:02. Categories: Accessibility, Tech. Audio-described version: https://www.youtube.com/watch?v=UCD5Ri9ecaw
+- [How NVDA & OSARA are empowering blind people globally](https://evilolive.com/work/nvda-osara/): Mick Curran and Jamie Teh created NVDA, an open source screen reader. Blind and low-vision developers, musicians, and audio engineers show how they use it, along with OSARA, Jamie’s project for making music in REAPER. Client: GitHub. Alex's role: Director, Co-Producer, Writer. Runtime: 10:49. Categories: Accessibility, Tech. Audio-described version: https://www.youtube.com/watch?v=N-y3yomLLSk
+- [Coding Accessibility: Dr. Asakawa](https://evilolive.com/work/dr-asakawa/): Dr. Chieko Asakawa lost her vision at a young age and found computers through a programming course that used assistive technology. Today she’s an IBM Fellow and chief executive director of Miraikan, the National Museum of Emerging Science and Innovation. Client: GitHub. Alex's role: Producer. Runtime: 9:33. Categories: Accessibility, Tech. Audio-described version: https://www.youtube.com/watch?v=kIgMb-PhhbQ
+- [Coding Accessibility: Paul](https://evilolive.com/work/paul-chiou/): Paul Chiou is paralyzed from the neck down and uses custom hardware and software he built to act as a mouse. As a Ph.D. student at USC, he writes software that finds and fixes accessibility barriers for keyboard users. Client: GitHub. Alex's role: Producer. Runtime: 8:45. Categories: Accessibility, Tech. Audio-described version: https://www.youtube.com/watch?v=-4lKAhsVMm8
+- [Coding Accessibility: Developing Our Inclusive Future](https://evilolive.com/work/inclusive-future-panel/): A panel of disabled developers and creators on how accessibility in software development has changed and what it means to be a developer with a disability. Client: GitHub. Alex's role: Producer. Runtime: 58:21. Categories: Accessibility, Tech.
+- [How Arnis turns any place on Earth into a Minecraft world](https://evilolive.com/work/arnis/): Arnis turns real-world coordinates into playable Minecraft worlds using OpenStreetMap data. Louis Erbkamm maintains it on his own, with help from the GitHub Copilot app. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 1:50. Categories: Tech, Portraits.
+- [How a GitHub lawyer uses Copilot CLI to verify AI outputs](https://evilolive.com/work/github-lawyer/): Dan, a corporate counsel at GitHub, used Copilot CLI to build Eyeball, an open source tool that puts screenshots of the source documents next to AI analysis so lawyers can check it. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 1:38. Categories: Tech, Portraits.
+- [Automating daily workflows with the GitHub Copilot app and MCP](https://evilolive.com/work/copilot-app-mcp/): A GitHub engineer’s morning triage, automated with scheduled workflows and MCP integrations in the GitHub Copilot app. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 1:39. Categories: Tech, Portraits.
+- [Turning a codebase into an 80s dungeon crawler with Copilot CLI](https://evilolive.com/work/dungeon-crawler/): Lee Reilly used GitHub Copilot CLI to build GH-Dungeons, a terminal roguelike where your repository becomes the map. Client: GitHub. Alex's role: Director, Producer, Writer. Runtime: 1:24. Categories: Tech, Portraits.
+- [How a designer built an ASCII animation tool with GitHub Copilot](https://evilolive.com/work/ascii-animation/): Designer Cameron Foxly used GitHub Copilot to build his own ASCII animation tool and bring the Copilot mascot to life in the terminal. Client: GitHub. Alex's role: Director, Producer. Runtime: 1:16. Categories: Tech, Portraits.
+- [How physicists at CERN use GitHub to analyze data](https://evilolive.com/work/cern/): Research fellow Batoul Diab on how the ALICE collaboration at CERN uses shared code on GitHub to analyze huge amounts of physics data. Client: GitHub. Alex's role: Director, Producer. Runtime: 0:54. Categories: Tech, Portraits.
+- [Microsoft Office Productivity Hack: James, Shen Zen Tea](https://evilolive.com/work/productivity-james/): Microsoft Office productivity hack featuring James of Shen Zen Tea. Directed, produced and edited by Alex Perrault. Client: Microsoft. Alex's role: Director, Producer, Editor. Runtime: 0:42. Categories: Tech, Portraits.
+- [Microsoft Office Productivity Hack: Tom, Driven Car Reviews](https://evilolive.com/work/productivity-tom/): Microsoft Office productivity hack featuring Tom of Driven Car Reviews. Directed, produced and edited by Alex Perrault. Client: Microsoft. Alex's role: Director, Producer, Editor. Runtime: 0:34. Categories: Tech, Portraits.
+- [Kindred at Home: Anthem](https://evilolive.com/work/kindred-anthem/): Anthem film for Kindred at Home. Directed, co-produced and written by Alex Perrault. Client: Kindred at Home. Alex's role: Director, Co-Producer, Writer. Runtime: 2:05. Categories: Healthcare.
+- [Kindred at Home: Clinicians](https://evilolive.com/work/kindred-clinicians/): Kindred at Home spot about its clinicians. Directed, co-produced and written by Alex Perrault. Client: Kindred at Home. Alex's role: Director, Co-Producer, Writer. Runtime: 0:56. Categories: Healthcare.
+- [Kindred at Home: Patient](https://evilolive.com/work/kindred-patient/): Kindred at Home spot about a patient. Directed, co-produced and written by Alex Perrault. Client: Kindred at Home. Alex's role: Director, Co-Producer, Writer. Runtime: 0:56. Categories: Healthcare.
+- [Sayana Press: giving Ugandan women a new contraceptive option](https://evilolive.com/work/sayana-press/): PATH film about Sayana Press, an injectable contraceptive that is easier for women in Uganda to get and use. Co-produced by Alex Perrault. Client: PATH. Alex's role: Co-Producer. Runtime: 2:38. Categories: Healthcare, Nonprofit.
+- [Sanitation Services for Everyone in India](https://evilolive.com/work/sanitation-india/): Swapnil runs sanitation services for India’s urban poor, with a mission to give everyone proper dignity. Client: Gates Foundation. Alex's role: Co-Producer. Runtime: 2:14. Categories: Healthcare, Nonprofit.
+- [How drones and open source are building maps for refugees](https://evilolive.com/work/drones-refugees/): In Kakuma, one of Africa’s largest refugee camps, UNHCR and the local community use drones, AI, and open source tools to make the first detailed maps of their home. Client: GitHub. Alex's role: Director, Producer. Runtime: 3:21. Categories: Nonprofit, Tech.
+- [Acer Barrier Breakers: Quiet Sound](https://evilolive.com/work/quiet-sound/): Only around 70 Southern Resident orcas are left, and ship noise makes it harder for them to hunt. Quiet Sound uses technology to tell crews when whales are near so they can slow down or change course. Client: Acer. Alex's role: Producer. Runtime: 1:58. Categories: Nonprofit, Tech.
+- [Acer Barrier Breakers: One Tree Planted](https://evilolive.com/work/one-tree-planted/): One Tree Planted plants a tree for every dollar it raises, and uses technology to find where trees are needed most and track how they grow. Client: Acer. Alex's role: Producer. Runtime: 1:40. Categories: Nonprofit, Tech.
+- [Acer Barrier Breakers: Computers for the Blind](https://evilolive.com/work/computers-for-the-blind/): In Dallas, volunteers at Computers for the Blind refurbish donated computers, install assistive software, and train people who are blind or visually impaired to use it. Client: Acer. Alex's role: Producer. Runtime: 0:30. Categories: Accessibility, Nonprofit, Tech.
+
+## Free tools
+
+- [Open Filmmaker Toolkit](https://github.com/open-filmmaker-toolkit): Free, open source tools for the paperwork behind making a film, starting with a clearance log and a music cue sheet. Coming soon.
+- [WriteBrite](): A writing app for scripts and short-form drama.
+- [Mapper Keeper](https://mapperkeeper.com/): A local-first battle map editor for tabletop role-playing games.
+
+
+## Questions
+
+- What kind of films do you make?
+  Documentary-style films for brands, built around real people telling their own stories. That includes customer stories, video portraits, and films about technology, healthcare and nonprofit work. Most recently I made films for GitHub and Microsoft.
+- Where are you based, and do you travel?
+  I'm based in Seattle and work as a local in Los Angeles, New York and London. I also travel for shoots anywhere in the world.
+- Can you run a whole production?
+  Yes. I can take a film from the creative brief through delivery, and I'll find and manage the crew, editors, composers and other specialists it needs. I can also come in for one part, like directing or editing.
+- How much does a film cost?
+  It depends on the project. Add a budget range to the project form and I'll tell you what it can cover.
+- Do you make cuts for social?
+  Yes. Most of my projects include short versions for social channels and events, and my short videos for GitHub and Microsoft have more than 30 million views.
+- Can you make accessible versions?
+  Yes, with captions, audio description and translated versions.
+- How do we get started?
+  Send a short outline through the project form or email alex@evilolive.com. A rough idea is enough to start.

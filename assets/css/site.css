@@ -290,6 +290,7 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .social-card a:hover .social-title{color:var(--accent)}
 .social-title{font-size:15px;line-height:1.4;font-weight:600}
 .social-meta{display:block;margin-top:4px;color:var(--muted);font-size:13px}
+.social-note{display:block;margin-top:6px;color:var(--soft);font-size:13px;line-height:1.4}
 @media (max-width:1000px){.social-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .social-more{display:flex;flex-direction:column;gap:72px;padding-top:88px;padding-bottom:40px}
