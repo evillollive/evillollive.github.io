@@ -83,7 +83,7 @@ if (form) {
   box.addEventListener('close', function () { img.removeAttribute('src'); if (opener) opener.focus(); });
 })();
 
-// Interview setups: click a photo (or "See them on a map") to swap the grid for a world map.
+// Interview setups: click a photo (mouse) or the toggle button (keyboard) (or "See them on a map") to swap the grid for a world map.
 // Click a dot to bring the photos back with that place's interviews highlighted.
 (function () {
   var stage = document.getElementById('iv-stage');
@@ -129,13 +129,12 @@ if (form) {
       return growTo(grid);
     }).then(function () {
       toggle.textContent = 'See them on a map'; busy = false;
-      var first = grid.querySelector('.is-on') || tiles[0];
-      if (first) first.focus({preventScroll: true});
+      // Tiles are mouse shortcuts only; keyboard focus returns to a button.
+      (files ? filter.querySelector('.iv-clear') : toggle).focus({preventScroll: true});
     });
   }
   tiles.forEach(function (t) {
     t.addEventListener('click', showMap);
-    t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showMap(); } });
   });
   dots.forEach(function (d) {
     d.addEventListener('click', function () { showGrid(d.getAttribute('data-files').split(' '), d.getAttribute('data-label')); });

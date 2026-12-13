@@ -3,11 +3,11 @@
     <h2 id="interviews-h">Everyone’s best side</h2>
     <button type="button" class="iv-toggle" aria-controls="iv-stage">See them on a map</button>
   </div>
-  <p class="iv-filter" hidden><span></span> <button type="button" class="iv-clear">Show all</button></p>
+  <p class="iv-filter" hidden aria-live="polite"><span></span> <button type="button" class="iv-clear">Show all</button></p>
   <div class="iv-stage" id="iv-stage">
     <ul class="iv-grid">
       {% for s in site.data.interviews %}
-      <li class="iv" tabindex="0" data-file="{{ s.file }}" role="button" aria-label="Interview setup{% if s.location != "" %} in {{ s.location | escape }}{% endif %}. Show on the map">
+      <li class="iv" data-file="{{ s.file }}">
         <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="" width="582" height="327" loading="lazy">
         {% if s.location != "" %}<span class="iv-cap">{{ s.location }}</span>{% endif %}
       </li>
