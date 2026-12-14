@@ -4,7 +4,7 @@ client: "Acer"
 year: 2021
 role: "Creative Director"
 cover: "3447"
-order: 4
+order: 3
 description: "Acer at the ShopRite LPGA Classic: caddies, golfers, tournament staff and the laptops that run the event."
 photos:
   - file: "3447"

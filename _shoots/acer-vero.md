@@ -4,7 +4,7 @@ client: "Acer"
 year: 2021
 role: "Creative Director"
 cover: "5914"
-order: 5
+order: 4
 description: "Product shoot for the Acer Aspire Vero, a laptop built from recycled plastic and shipped in recycled packaging."
 photos:
   - file: "5395"

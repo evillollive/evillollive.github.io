@@ -5,7 +5,7 @@ year: 2024
 role: "Creative Director"
 cover: "00030"
 cover_position: "50% 12%"
-order: 8
+order: 7
 description: "Lifestyle shoot for the GitHub Shop's spring collection: pickleball, bike rides, campfires and roller skating, all outdoors."
 photos:
   - file: "08930"

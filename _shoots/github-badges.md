@@ -1,7 +1,7 @@
 ---
 title: "GitHub Universe Badges"
 client: "GitHub"
-year: 2025
+year: 2026
 role: "Creative Director"
 cover: "4677"
 cover_position: "50% 70%"
