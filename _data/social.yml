@@ -7,12 +7,14 @@
   note: "My most-watched post. On YouTube, it's GitHub's #1 Short ever for new subscribers."
   url: https://www.instagram.com/github/reel/DQL2aq3DO3C/
   thumb: Busz5mhYa_s.jpg
+  alt: "Christian Grobmeier seated in a white vaulted hall"
 - title: The best new GitHub swag?
   client: GitHub
   platform: Instagram
   views: 1M
   url: https://www.instagram.com/github/reel/C7Ed0xDsYC7/
   thumb: C7Ed0xDsYC7.jpg
+  alt: "A woman roller skating outdoors in a GitHub letterman jacket"
 - title: "Linus Torvalds: Known more for Git than Linux?"
   client: GitHub
   platform: YouTube Shorts
@@ -20,6 +22,7 @@
   url: https://www.youtube.com/shorts/0wLidyXzFk8
   note: GitHub's second most-watched Short ever.
   thumb: 0wLidyXzFk8.jpg
+  alt: "Linus Torvalds smiling in a gray quarter-zip"
 - title: "Code is the language that we use to understand physics"
   client: GitHub
   platform: Instagram
@@ -27,6 +30,7 @@
   url: https://www.instagram.com/github/reel/Da2--z-kW8i/
   note: Filmed at CERN, where the web was born.
   thumb: Da2--z-kW8i.jpg
+  alt: "A CERN physicist in a hard hat and headscarf"
 - title: The surprising origin of Python's name
   client: GitHub
   platform: YouTube Shorts
@@ -34,6 +38,7 @@
   url: https://www.youtube.com/shorts/FW7tsn75zh4
   note: Guido van Rossum, who created Python, on where the name came from.
   thumb: FW7tsn75zh4.jpg
+  alt: "A gray-haired developer in a Reactor T-shirt"
 - title: Anders Hejlsberg on the worst programming language for AI
   client: GitHub
   platform: YouTube Shorts
@@ -41,3 +46,4 @@
   url: https://www.youtube.com/shorts/P_gizaPKgPY
   note: From my film with Anders Hejlsberg, who created C# and TypeScript.
   thumb: P_gizaPKgPY.jpg
+  alt: "Anders Hejlsberg mid-sentence in a bright office"

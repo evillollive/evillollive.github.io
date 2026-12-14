@@ -8,7 +8,7 @@
     <ul class="iv-grid">
       {% for s in site.data.interviews %}
       <li class="iv" data-file="{{ s.file }}">
-        <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="" width="582" height="327" loading="lazy">
+        <img src="/assets/img/interviews/{{ s.file }}.jpg" alt="{{ s.alt | escape }}" width="582" height="327" loading="lazy">
         {% if s.location != "" %}<span class="iv-cap">{{ s.location }}</span>{% endif %}
       </li>
       {% endfor %}
