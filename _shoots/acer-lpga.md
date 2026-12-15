@@ -13,6 +13,8 @@ photos:
     alt: "The ShopRite LPGA Classic presented by Acer sign"
   - file: "3530"
     alt: "A tournament staffer takes a call from a golf cart"
+  - file: "3925"
+    alt: "A tournament staffer types on a laptop in the operations office"
   - file: "3654"
     alt: "A smiling tournament staffer walks the course with an Acer laptop"
     tall: true
@@ -24,6 +26,4 @@ photos:
     alt: "Irons and a headcover in a golf bag"
   - file: "3895"
     alt: "A tournament staffer smiles at her Acer monitor"
-  - file: "3925"
-    alt: "A tournament staffer types on a laptop in the operations office"
 ---
