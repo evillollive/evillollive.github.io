@@ -3,7 +3,8 @@ title: "Acer Barrier Breakers"
 client: "Acer"
 year: 2021
 role: "Creative Director"
-cover: "5627"
+cover: "0809"
+cover_position: "50% 60%"
 order: 2
 description: "Stills from Acer's Barrier Breakers series: nonprofits putting donated and refurbished computers to work, from training veterans to planting trees."
 photos:
