@@ -3,15 +3,11 @@ title: "GitHub Universe Badges"
 client: "GitHub"
 year: 2026
 role: "Creative Director"
-cover: "4677"
+cover: "4703"
 cover_position: "50% 70%"
 order: 9
 description: "Product shoot for GitHub Universe's hackable conference badges, with color and e-ink screens."
 photos:
-  - file: "4290"
-    alt: "A purple GitHub Universe badge with a pixel-art Mona, its screen showing the badge's app menu"
-    w: 720
-    h: 900
   - file: "4313"
     alt: "A GitHub badge on a rack of circuit boards, Mona on its screen"
     tall: true
@@ -45,10 +41,6 @@ photos:
     h: 900
   - file: "4636"
     alt: "A purple GitHub badge in front of the other badge designs"
-    w: 900
-    h: 900
-  - file: "4677"
-    alt: "The full family of GitHub badges lined up on a box in a warehouse"
     w: 900
     h: 900
   - file: "4703"
