@@ -4,7 +4,7 @@ client: "Intel"
 year: 2024
 role: "Creative Director"
 cover: "2880"
-order: 2
+order: 6
 gallery: grid
 description: "Lifestyle photo shoot for Intel Arc graphics: gamers, creators, and PC builders at home and in an esports arena."
 photos:

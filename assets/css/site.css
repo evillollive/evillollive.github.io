@@ -210,6 +210,11 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .shoot-hero + .shoot-gallery{padding-top:20px}
 .shoot-gallery.is-grid{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .shoot-gallery.is-grid .shot{margin:0}
+.shoot-stories{padding-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+.story .shot{margin:0 0 20px}
+.story-label{font-family:inherit;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:4px 0 12px}
+@media (max-width:900px){.shoot-stories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.shoot-stories{grid-template-columns:1fr}}
 .lightbox{padding:0;border:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
 .lightbox::backdrop{background:rgba(10,10,9,.94)}
 .lightbox[open]{display:flex;align-items:center;justify-content:center}

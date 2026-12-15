@@ -19,13 +19,24 @@ layout: default
   </a>
 </section>
 
+{% if page.stories %}
+<section class="wrap shoot-stories" aria-label="{{ page.title }} photos">
+  {% for st in page.stories %}<div class="story">
+    <h2 class="story-label">{{ st }}</h2>
+    {% for p in page.photos %}{% if p.story == st and p.file != page.cover %}<a class="shot" href="{{ dir }}/{{ p.file }}.jpg" data-alt="{{ p.alt | escape }}">
+    <img src="{{ dir }}/{{ p.file }}-sm.jpg" alt="{{ p.alt | escape }}" {% if p.w %}width="{{ p.w }}" height="{{ p.h }}"{% elsif p.tall %}width="600" height="900"{% else %}width="900" height="600"{% endif %} loading="lazy">
+  </a>{% endif %}{% endfor %}
+  </div>{% endfor %}
+</section>
+{% else %}
 <section class="wrap shoot-gallery{% if page.gallery == 'grid' %} is-grid{% endif %}" aria-label="{{ page.title }} photos">
   {% for p in page.photos %}{% if p.file == page.cover %}{% continue %}{% endif %}
   <a class="shot" href="{{ dir }}/{{ p.file }}.jpg" data-alt="{{ p.alt | escape }}">
-    <img src="{{ dir }}/{{ p.file }}-sm.jpg" alt="{{ p.alt | escape }}" {% if p.tall %}width="600" height="900"{% else %}width="900" height="600"{% endif %}{% unless forloop.index <= 4 %} loading="lazy"{% endunless %}>
+    <img src="{{ dir }}/{{ p.file }}-sm.jpg" alt="{{ p.alt | escape }}" {% if p.w %}width="{{ p.w }}" height="{{ p.h }}"{% elsif p.tall %}width="600" height="900"{% else %}width="900" height="600"{% endif %}{% unless forloop.index <= 4 %} loading="lazy"{% endunless %}>
   </a>
   {% endfor %}
 </section>
+{% endif %}
 
 <p class="wrap ask"><a href="/photos/">← All photo shoots</a></p>
 
