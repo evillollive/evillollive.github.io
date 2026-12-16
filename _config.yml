@@ -38,7 +38,11 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/img/og-default.jpg
+      image:
+        path: /assets/img/og-alex.jpg
+        alt: "Alex Perrault in a red CERN hard hat, next to the words Alex Perrault, films for brands about people who love what they do"
+        width: 1200
+        height: 630
   - scope:
       path: ""
       type: films
