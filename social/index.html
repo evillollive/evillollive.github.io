@@ -12,15 +12,19 @@ permalink: /social/
       {% if st.note %}<p class="stats-note">{{ st.note }}</p>{% endif %}
     </div>{% endfor %}
   </div>
+  <p class="sheet-link"><a href="{{ site.data.copy.social_sheet }}">{{ site.data.copy.social_sheet_label }}&nbsp;<span aria-hidden="true">↗</span></a></p>
 </section>
 <section class="wrap social-more">
   <div class="growth">
-    <div class="growth-text">
-      <p class="stat"><span class="stat-num">{{ site.data.copy.social_growth.number }}</span> <span class="stat-label">{{ site.data.copy.social_growth.label }}</span></p>
-      <p class="stats-note" id="growth-t">{{ site.data.copy.social_growth.chart_title }}</p>
+    <div class="growth-text social-stats">
+      {% for st in site.data.copy.social_growth %}<p class="stat"><span class="stat-num">{{ st.number }}</span> <span class="stat-label">{{ st.label }}</span></p>
+      {% endfor %}
     </div>
     <figure class="growth-chart">
-      <p class="stat-group-label">{{ site.data.copy.social_growth.chart_label }}</p>
+      <div>
+        <p class="stat-group-label">{{ site.data.copy.social_chart.label }}</p>
+        <p class="stats-note" id="growth-t">{{ site.data.copy.social_chart.title }}</p>
+      </div>
       {% include yt-growth.svg %}
     </figure>
   </div>

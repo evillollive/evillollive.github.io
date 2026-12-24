@@ -20,15 +20,22 @@ contact_intro: Tell me a little about the project. A rough outline is enough to 
 
 closing_line: Have a story in mind?
 social_growth:
-  number: 79%
-  label: of views on the Shorts GitHub posted in 2025 went to mine
-  chart_label: Monthly YouTube views
-  chart_title: GitHub's channel, 2024 to 2026 (3-month average)
+  - number: 79%
+    label: of views on the Shorts GitHub posted in 2025 went to mine
+  - number: 2.4x
+    label: as many views on GitHub's channel in 2025 as in 2024
+  - number: 2M+
+    label: views on my long films for GitHub's YouTube channel (611K paid)
+social_chart:
+  label: Monthly YouTube views
+  title: GitHub's channel, 2024 to 2026 (3-month average)
 social_highlights:
   - number: 3.2M
     label: views on the Log4Shell reel, my most-watched post
   - number: 1M
     label: views on GitHub's first Instagram post to reach a million
+social_sheet_label: One sheet (PDF)
+social_sheet: /assets/alex-perrault-social-one-sheet.pdf
 social_platforms_title: Views by story
 social_platforms:
   - name: Log4Shell
@@ -44,7 +51,7 @@ social_platforms:
 social_top:
   - number: 30M+
     label: views
-    note: 23M organic, 7M paid (Microsoft YouTube)
+    note: 23M organic, 7M+ paid (Microsoft YouTube)
   - number: 45%
     label: of all views GitHub's YouTube Shorts have ever had came from mine
   - number: 750K+

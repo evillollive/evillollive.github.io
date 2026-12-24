@@ -358,3 +358,5 @@ h2{font-family:var(--disp);font-size:32px;font-weight:700;letter-spacing:-.01em}
 .faq[open] summary::after{content:"\2212"}
 .faq summary:hover{color:var(--accent)}
 .faq p{margin:0 0 16px;color:var(--soft);max-width:640px}
+.sheet-link{margin:32px 0 0;font-weight:600}
+.growth{align-items:start}.growth-text.social-stats{flex-direction:column;gap:36px;margin-top:0}.growth-chart .stats-note{margin-top:6px}
