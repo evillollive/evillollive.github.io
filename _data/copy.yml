@@ -45,13 +45,13 @@ social_platforms:
   - name: Linus Torvalds
     views: 5.2
   - name: Anders Hejlsberg
-    views: 1.3
+    views: 1.4
   - name: GitHub Shop
     views: 1.0
 social_top:
-  - number: 30M+
+  - number: 32M+
     label: views
-    note: 23M organic, 7M+ paid (Microsoft YouTube)
+    note: 24M+ organic, 7M+ paid (Microsoft YouTube)
   - number: 45%
     label: of all views GitHub's YouTube Shorts have ever had came from mine
   - number: 750K+
